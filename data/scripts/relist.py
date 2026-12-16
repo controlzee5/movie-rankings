@@ -29,5 +29,5 @@ for f,(t,items) in sorted(load_lists().items()):
     if lo<=cur-1<=hi: continue   # current spot still fine
     after=rest[lo-1][2] if lo>0 else None; before=rest[hi][2] if hi<len(rest) else None
     spot=f"#{lo+1}" if lo==hi else f"#{lo+1}–{hi+1}"
-    out.append(f"{t}: #{cur} → {spot}"+(f" (below {after}" if after else " (")+(f", above {before})" if before else ")"))
+    out.append(f"{t}: #{cur} → {spot}"+" ("+", ".join(([f"below {after}"] if after else [])+([f"above {before}"] if before else []))+")")
 print('\n'.join(out) or 'all lists still consistent')

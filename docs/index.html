@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Movie head-to-heads</title>
+<style>
+  :root { --bg:#14181c; --card:#1f252b; --line:#2c343c; --text:#e8ecef; --muted:#9aa6b1; --accent:#40bcf4; --good:#00c030; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:17px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background:var(--bg); color:var(--text);
+         padding: max(16px, env(safe-area-inset-top)) 16px 40px; }
+  main { max-width: 520px; margin: 0 auto; }
+  h1 { font-size: 22px; margin: 4px 0 16px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px; margin-bottom:14px; }
+  .muted { color:var(--muted); font-size:15px; }
+  .q { font-size:15px; color:var(--muted); margin-bottom:12px; }
+  .pick { display:block; width:100%; text-align:left; background:#283038; color:var(--text); border:1px solid var(--line);
+          border-radius:12px; padding:18px 16px; margin:10px 0; font-size:19px; font-weight:600; cursor:pointer; }
+  .pick small { display:block; font-weight:400; font-size:14px; color:var(--muted); margin-top:2px; }
+  .pick:active { background:#33404c; }
+  .vs { text-align:center; color:var(--muted); font-size:13px; letter-spacing:.1em; }
+  button.small, a.small { background:none; border:1px solid var(--line); color:var(--muted); border-radius:10px; padding:8px 12px; font-size:15px; cursor:pointer; }
+  button.main { width:100%; background:var(--accent); color:#06222f; border:0; border-radius:12px; padding:15px; font-size:18px; font-weight:700; margin-top:10px; cursor:pointer; }
+  button.main:disabled { opacity:.4; }
+  label.opt { display:flex; gap:12px; align-items:center; padding:12px 4px; border-bottom:1px solid var(--line); font-size:17px; }
+  label.opt:last-of-type { border-bottom:0; }
+  label.opt input { width:22px; height:22px; accent-color: var(--accent); }
+  input[type=password] { width:100%; padding:12px; border-radius:10px; border:1px solid var(--line); background:#0f1316; color:var(--text); font-size:16px; }
+  .msg { padding:8px 0; border-bottom:1px solid var(--line); font-size:15px; white-space:pre-wrap; }
+  .msg:last-child { border-bottom:0; }
+  .bar { height:6px; background:#283038; border-radius:3px; overflow:hidden; margin:10px 0 2px; }
+  .bar > div { height:100%; background:var(--good); }
+  .row { display:flex; gap:8px; justify-content:space-between; align-items:center; }
+  .spin { display:inline-block; width:16px; height:16px; border:2px solid var(--muted); border-top-color:transparent; border-radius:50%; animation:s 1s linear infinite; vertical-align:-3px; margin-right:6px; }
+  @keyframes s { to { transform: rotate(360deg); } }
+</style>
+</head>
+<body>
+<main>
+  <div class="row"><h1>Movie head-to-heads</h1><button class="small" id="refresh">Refresh</button></div>
+  <div id="app"><div class="card muted"><span class="spin"></span>Loading…</div></div>
+  <div class="card" id="msgs" hidden><div class="q">Recent updates</div><div id="msglist"></div></div>
+  <div class="muted" style="text-align:center;margin-top:20px"><button class="small" id="forget">Forget my token on this device</button></div>
+</main>
+<script>
+const REPO = 'controlzee5/movie-rankings', BRANCH = 'main';
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const stars = r => '★'.repeat(Math.floor(r)) + (r % 1 ? '½' : '');
+let token = localStorage.getItem('mr_token') || '';
+let data = null, waitingFor = null;
+
+async function api(path, opts = {}) {
+  const h = { 'Accept': 'application/vnd.github+json' };
+  if (token) h['Authorization'] = 'Bearer ' + token;
+  const r = await fetch('https://api.github.com/repos/' + REPO + path, { ...opts, headers: { ...h, ...(opts.headers || {}) }, cache: 'no-store' });
+  if (!r.ok) throw new Error(r.status + ' ' + (await r.text()).slice(0, 200));
+  return r.json();
+}
+async function load() {
+  const f = await api('/contents/data/pending.json?ref=' + BRANCH + '&t=' + Date.now());
+  const txt = new TextDecoder().decode(Uint8Array.from(atob(f.content.replace(/\n/g, '')), c => c.charCodeAt(0)));
+  return JSON.parse(txt);
+}
+async function save(answer) {
+  const body = JSON.stringify(answer, null, 1);
+  const b64 = btoa(String.fromCharCode(...new TextEncoder().encode(body)));
+  const name = 'data/answers/' + new Date().toISOString().replace(/[:.]/g, '-') + '.json';
+  await api('/contents/' + name, { method: 'PUT', body: JSON.stringify({ message: 'Answer from the head-to-head page', content: b64, branch: BRANCH }) });
+}
+
+function showMsgs() {
+  const m = (data && data.messages || []).slice(-8).reverse();
+  $('#msgs').hidden = !m.length;
+  $('#msglist').innerHTML = m.map(x => `<div class="msg">${esc(x.text)}<div class="muted">${new Date(x.at).toLocaleString()}</div></div>`).join('');
+}
+
+function tokenScreen(err) {
+  $('#app').innerHTML = `<div class="card">
+    <div class="q">One-time setup on this device</div>
+    <p>To save answers, paste a GitHub token that can only write to <b>movie-rankings</b>. It stays in this browser.</p>
+    <ol class="muted">
+      <li>Open <a style="color:var(--accent)" href="https://github.com/settings/personal-access-tokens/new" target="_blank">github.com/settings/personal-access-tokens/new</a></li>
+      <li>Name it "movie page". Expiration: up to a year.</li>
+      <li>Repository access: <b>Only select repositories</b> → movie-rankings</li>
+      <li>Permissions → Repository → <b>Contents: Read and write</b></li>
+      <li>Generate, copy, paste below.</li>
+    </ol>
+    ${err ? `<p style="color:#ff8a8a">${esc(err)}</p>` : ''}
+    <input type="password" id="tok" placeholder="github_pat_…" autocomplete="off">
+    <button class="main" id="savetok">Save</button></div>`;
+  $('#savetok').onclick = () => { token = $('#tok').value.trim(); localStorage.setItem('mr_token', token); start(); };
+}
+
+function render() {
+  showMsgs();
+  if (waitingFor) {
+    $('#app').innerHTML = `<div class="card"><span class="spin"></span>Saved. Updating your ranking… (about a minute)</div>`;
+    return;
+  }
+  const t = data.tasks[0];
+  if (!t) {
+    $('#app').innerHTML = `<div class="card"><b>All caught up.</b><div class="muted">Nothing to answer right now. Checked ${new Date(data.at).toLocaleString()}.</div></div>`;
+    return;
+  }
+  const more = data.tasks.length > 1 ? `<div class="muted">${data.tasks.length - 1} more after this.</div>` : '';
+  if (t.type === 'which') return renderWhich(t, more);
+  if (t.type === 'place') return renderPlace(t, more);
+}
+
+function renderWhich(t, more) {
+  const hub = t.films.find(f => f.uri === t.hub);
+  let desc;
+  if (hub) {
+    const others = t.films.filter(f => f !== hub).map(f => f.name);
+    desc = hub.dir === 'up' ? `<b>${esc(hub.name)}</b> is now above ${esc(others.join(', '))}.`
+                            : `${esc(others.join(', '))} ${others.length > 1 ? 'are' : 'is'} now above <b>${esc(hub.name)}</b>.`;
+  } else desc = t.pairs.map(p => `${esc(p[0])} is now above ${esc(p[1])}`).join('; ') + '.';
+  $('#app').innerHTML = `<div class="card">
+    <div class="q">I see you reordered <b>${esc(t.list)}</b></div>
+    <p>${desc}</p><p>Which film(s) did you move?</p>
+    ${t.films.map((f, i) => `<label class="opt"><input type="checkbox" value="${i}"> <span>${esc(f.name)} <span class="muted">(${f.year}) ${f.dir === 'up' ? 'moved up' : f.dir === 'down' ? 'moved down' : 'moved'}</span></span></label>`).join('')}
+    <button class="main" id="go" disabled>Next</button>${more}</div>`;
+  const boxes = [...document.querySelectorAll('input[type=checkbox]')];
+  boxes.forEach(b => b.onchange = () => $('#go').disabled = !boxes.some(x => x.checked));
+  $('#go').onclick = () => submit({ type: 'which', task_id: t.id, movers: boxes.filter(b => b.checked).map(b => t.films[+b.value].uri) });
+}
+
+let search = null;
+function renderPlace(t, more) {
+  if (!search || search.id !== t.id) search = { id: t.id, lo: 0, hi: t.candidates.length, hist: [] };
+  const s = search, f = t.film;
+  if (s.lo >= s.hi) {
+    const above = s.lo > 0 ? t.candidates[s.lo - 1] : t.after, below = s.lo < t.candidates.length ? t.candidates[s.lo] : null;
+    $('#app').innerHTML = `<div class="card"><div class="q">Found its spot</div>
+      <p><b>${esc(f.name)}</b> goes ${above ? 'below ' + esc(above.name) : 'at the top'}${below ? ' and above ' + esc(below.name) : ''}.</p>
+      <button class="main" id="go">Save</button>
+      <div style="margin-top:10px"><button class="small" id="undo">Undo last answer</button></div></div>`;
+    $('#go').onclick = () => submit({ type: 'place', task_id: t.id, index: s.lo });
+    $('#undo').onclick = undo;
+    return;
+  }
+  const mid = Math.floor((s.lo + s.hi) / 2), c = t.candidates[mid];
+  const left = Math.ceil(Math.log2(s.hi - s.lo + 1));
+  const total = Math.ceil(Math.log2(t.candidates.length + 1));
+  const why = t.why === 'new' ? 'New ' + stars(f.rating) : esc(t.why);
+  $('#app').innerHTML = `<div class="card">
+    <div class="q">Placing <b>${esc(f.name)}</b> (${f.year}) · ${why}</div>
+    <div class="bar"><div style="width:${Math.round(100 * (total - left) / total)}%"></div></div>
+    <div class="muted">About ${left} question${left > 1 ? 's' : ''} left</div>
+    <p style="margin-bottom:4px">Which is better?</p>
+    <button class="pick" id="a">${esc(f.name)}<small>${f.year}</small></button>
+    <div class="vs">VS</div>
+    <button class="pick" id="b">${esc(c.name)}<small>${c.year} · now #${c.pos}</small></button>
+    ${s.hist.length ? '<button class="small" id="undo">Undo</button>' : ''}${more}</div>`;
+  $('#a').onclick = () => { s.hist.push([s.lo, s.hi]); s.hi = mid; renderPlace(t, more); };
+  $('#b').onclick = () => { s.hist.push([s.lo, s.hi]); s.lo = mid + 1; renderPlace(t, more); };
+  if ($('#undo')) $('#undo').onclick = undo;
+}
+function undo() { const p = search.hist.pop(); if (p) { [search.lo, search.hi] = p; render(); } }
+
+async function submit(answer) {
+  try {
+    if (!token) return tokenScreen();
+    await save(answer);
+    waitingFor = data.at; search = null; render(); poll();
+  } catch (e) {
+    if (String(e).startsWith('401') || String(e).startsWith('403') || String(e).startsWith('404')) tokenScreen('That token could not save (' + e.message.slice(0, 3) + '). Check it can write Contents on movie-rankings.');
+    else $('#app').insertAdjacentHTML('afterbegin', `<div class="card" style="color:#ff8a8a">Could not save: ${esc(e.message)}</div>`);
+  }
+}
+async function poll() {
+  for (let i = 0; i < 60 && waitingFor; i++) {
+    await new Promise(r => setTimeout(r, 8000));
+    try { const d = await load(); if (d.at !== waitingFor) { data = d; waitingFor = null; } } catch (e) {}
+  }
+  if (waitingFor) { waitingFor = null; $('#app').innerHTML = '<div class="card">Still updating. Tap Refresh in a minute.</div>'; return; }
+  render();
+}
+async function start() {
+  if (!token) return tokenScreen();
+  try { data = await load(); render(); }
+  catch (e) { if (/^40[134]/.test(e.message)) tokenScreen('That token did not work (' + e.message.slice(0, 3) + ').'); else $('#app').innerHTML = `<div class="card">Could not load: ${esc(e.message)}</div>`; }
+}
+$('#refresh').onclick = () => { waitingFor = null; start(); };
+$('#forget').onclick = () => { localStorage.removeItem('mr_token'); token = ''; tokenScreen(); };
+start();
+</script>
+</body>
+</html>

@@ -36,6 +36,11 @@ if 'nothing new' not in di:
             out = run(*args).splitlines()
             add(f'Where {name} ({year}) can go', '\n'.join(out[:3] + [l for l in out if l.startswith('  #')][:40]), True)
 
+pe = run('pending.py')
+n = int(re.search(r'(\d+) question', pe).group(1)) if re.search(r'(\d+) question', pe) else 0
+if n: add('Questions for you', f'{n} question(s) waiting. Answer them at https://controlzee5.github.io/movie-rankings/', True)
+other = [l for l in pe.splitlines() if 'question(s) waiting' not in l]
+if other: add('Automatic changes', '\n'.join(other), True)
 report = '# Daily movie check\n\n' + ('\n\n'.join(sections) if sections else 'All clean.')
 open('report.md', 'w').write(report + '\n')
 print(report)

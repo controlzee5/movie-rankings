@@ -1,0 +1,31 @@
+name: Apply answers
+on:
+  push:
+    paths: ['data/answers/**']
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: rankings
+  cancel-in-progress: false
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - name: Apply answers
+        working-directory: data/scripts
+        run: python3 apply.py
+      - name: Save
+        run: |
+          git config user.name "movie-check"
+          git config user.email "movie-check@users.noreply.github.com"
+          git add -A data
+          git diff --cached --quiet || (git commit -m "Apply answers" && git pull --rebase -q && git push)
+      - name: Open an issue with list edits
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -s data/scripts/report.md ]; then gh issue create --title "List edits $(date -u +%F)" --body-file data/scripts/report.md; fi
