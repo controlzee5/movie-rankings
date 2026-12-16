@@ -1,0 +1,44 @@
+# Daily check: runs every step, writes report.md, prints NOTIFY=1 when something needs Chris.
+# Run from data/scripts:  python3 daily.py
+import subprocess, sys, re, os
+def run(*a, timeout=900):
+    try:
+        r = subprocess.run([sys.executable, *a], capture_output=True, text=True, timeout=timeout)
+        return (r.stdout + r.stderr).strip()
+    except subprocess.TimeoutExpired:
+        return f'{a[0]}: timed out'
+sections = []; notify = False
+def add(title, body, flag):
+    global notify
+    notify |= flag
+    if flag: sections.append(f'## {title}\n\n```\n{body}\n```')
+
+ll = run('lists_live.py', '--apply')
+bad = [l for l in ll.splitlines() if 'could not load' in l or 'only first' in l]
+changed = [l for l in ll.splitlines() if 'DIFFERS' in l or l.strip().startswith(('added:', 'removed:', 'moved:'))]
+if len(bad) > 5:
+    add('Letterboxd blocked the list check', f'{len(bad)} of 65 lists could not load. Nothing was applied for them.\n' + '\n'.join(bad[:10]), True)
+elif bad:
+    add('Some lists could not load', '\n'.join(bad), True)
+if changed:
+    add('List edits pulled from Letterboxd', '\n'.join(changed), True)
+
+cl = run('check_lists.py');   add('List contradictions', cl, 'all lists consistent' not in cl)
+oc = run('order_check.py');   add('List order vs ranking (do not assume which film moved)', oc, 'top-580 matches all lists' not in oc)
+tl = run('top250_live.py');   add("Public 'Chris's Top 250' list differs", tl, 'LIVE TOP 250 MATCHES' not in tl)
+di = run('diary.py')
+if 'nothing new' not in di:
+    add('New diary entries', di, True)
+    for m in re.finditer(r'^TOP 250: (.+?) \((\d{4})\) (?:new|[\d.]+ -> )([\d.]+)★', di, re.M):
+        name, year, rt = m.groups()
+        if float(rt) >= 4:
+            args = ['place.py', name, year, rt] + ([] if ' new' in m.group(0) else ['--rerate'])
+            out = run(*args).splitlines()
+            add(f'Where {name} ({year}) can go', '\n'.join(out[:3] + [l for l in out if l.startswith('  #')][:40]), True)
+
+report = '# Daily movie check\n\n' + ('\n\n'.join(sections) if sections else 'All clean.')
+open('report.md', 'w').write(report + '\n')
+print(report)
+print('NOTIFY=1' if notify else 'NOTIFY=0')
+gh = os.environ.get('GITHUB_OUTPUT')
+if gh: open(gh, 'a').write(f'notify={int(notify)}\n')

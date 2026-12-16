@@ -1,0 +1,29 @@
+name: Daily movie check
+on:
+  schedule:
+    - cron: '0 12 * * *'   # 7am Eastern in winter, 8am in summer (GitHub uses UTC)
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run checks
+        id: run
+        working-directory: data/scripts
+        run: python3 daily.py
+      - name: Save updated data
+        run: |
+          git config user.name "movie-check"
+          git config user.email "movie-check@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || (git commit -m "Daily check $(date -u +%F)" && git push)
+      - name: Open an issue when something needs you
+        if: steps.run.outputs.notify == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh issue create --title "Movie check $(date -u +%F)" --body-file data/scripts/report.md
