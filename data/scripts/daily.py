@@ -8,10 +8,10 @@ def run(*a, timeout=900):
     except subprocess.TimeoutExpired:
         return f'{a[0]}: timed out'
 sections = []; notify = False
-def add(title, body, flag):
+def add(title, body, flag, info=False):
     global notify
     notify |= flag
-    if flag: sections.append(f'## {title}\n\n```\n{body}\n```')
+    if flag or info: sections.append(f'## {title}\n\n```\n{body}\n```')
 
 ll = run('lists_live.py', '--apply')
 bad = [l for l in ll.splitlines() if 'could not load' in l or 'only first' in l]
@@ -21,7 +21,7 @@ if len(bad) > 5:
 elif bad:
     add('Some lists could not load', '\n'.join(bad), True)
 if changed:
-    add('List edits pulled from Letterboxd', '\n'.join(changed), True)
+    add('List edits pulled from Letterboxd (for info)', '\n'.join(changed), False, info=True)
 
 cl = run('check_lists.py');   add('List contradictions', cl, 'all lists consistent' not in cl)
 oc = run('order_check.py');   add('List order vs ranking (do not assume which film moved)', oc, 'top-580 matches all lists' not in oc)
