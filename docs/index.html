@@ -42,6 +42,12 @@
   <div class="row"><h1>Movie head-to-heads</h1><button class="small" id="refresh">Refresh</button></div>
   <div id="app"><div class="card muted"><span class="spin"></span>Loading…</div></div>
   <div class="card" id="msgs" hidden><div class="q">Recent updates</div><div id="msglist"></div></div>
+  <div class="card"><div class="q">Download your ranking</div>
+    <div class="row" style="justify-content:flex-start;flex-wrap:wrap">
+      <button class="small" id="dl-all">All 4★–5★ (CSV)</button>
+      <button class="small" id="dl-250">Top 250 (CSV)</button>
+    </div>
+    <div class="muted" style="margin-top:8px">Columns: Position, Name, Year, Rating, Letterboxd URI. Letterboxd can import them as a list.</div></div>
   <div class="muted" style="text-align:center;margin-top:20px"><button class="small" id="forget">Forget my token on this device</button></div>
 </main>
 <script>
@@ -184,6 +190,21 @@ async function start() {
   try { data = await load(); render(); }
   catch (e) { if (/^40[134]/.test(e.message)) tokenScreen('That token did not work (' + e.message.slice(0, 3) + ').'); else $('#app').innerHTML = `<div class="card">Could not load: ${esc(e.message)}</div>`; }
 }
+async function download(path, name) {
+  try {
+    const r = await fetch('https://api.github.com/repos/' + REPO + '/contents/' + path + '?ref=' + BRANCH + '&t=' + Date.now(),
+      { headers: Object.assign({ 'Accept': 'application/vnd.github.raw' }, token ? { 'Authorization': 'Bearer ' + token } : {}), cache: 'no-store' });
+    if (!r.ok) throw new Error(r.status);
+    const blob = new Blob([await r.text()], { type: 'text/csv' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = name + '-' + new Date().toISOString().slice(0, 10) + '.csv';
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+  } catch (e) { alert('Could not download: ' + e.message); }
+}
+$('#dl-all').onclick = () => download('data/top-580.csv', 'movie-ranking-4-to-5-stars');
+$('#dl-250').onclick = () => download('data/top-250.csv', 'movie-ranking-top-250');
 $('#refresh').onclick = () => { waitingFor = null; start(); };
 $('#forget').onclick = () => { localStorage.removeItem('mr_token'); token = ''; tokenScreen(); };
 start();
