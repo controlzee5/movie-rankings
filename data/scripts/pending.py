@@ -57,6 +57,7 @@ def build():
         if w['conflict']: notes.append(f"{ratings[k]['name']}: your lists put it both above and below {', '.join(w['conflict'])}. A list needs fixing first.")
         elif not w['candidates']:
             placelib.place(k, ratings[k]['name'], ratings[k]['year'], ratings[k]['r'], w['after'] and w['after']['uri'])
+            if k in queued: json.dump([q for q in queue if q['uri'] != k], open(QF, 'w'), indent=1)
             notes.append(f"{ratings[k]['name']} had only one possible spot and was placed there.")
             return build_again(notes)
         else: tasks.append(t)
@@ -65,13 +66,14 @@ def build():
 _depth = [0]
 def build_again(notes):
     _depth[0] += 1
-    if _depth[0] > 50: return [], notes
+    if _depth[0] > 50: return [], notes + ['Something kept repeating while preparing questions; Claude should take a look.']
     t, n = build(); return t, notes + n
 
 if __name__ == '__main__':
     tasks, notes = build()
     old = json.load(open(D + 'pending.json')) if os.path.exists(D + 'pending.json') else {}
     msgs = old.get('messages', [])
+    notes = list(dict.fromkeys(notes))
     msgs += [dict(at=datetime.datetime.now(datetime.UTC).replace(tzinfo=None).isoformat(timespec='seconds') + 'Z', text=n) for n in notes]
     json.dump(dict(at=datetime.datetime.now(datetime.UTC).replace(tzinfo=None).isoformat(timespec='seconds') + 'Z', tasks=tasks, messages=msgs[-30:]),
               open(D + 'pending.json', 'w'), ensure_ascii=False, indent=1)

@@ -65,6 +65,7 @@ if after != before:
     report.append("### Edits for your Letterboxd list 'Chris's Top 250'\n```\n" + '\n'.join(ed) + "\n```")
 
 tasks, notes = pending.build()
+notes = list(dict.fromkeys(notes))
 now = datetime.datetime.now(datetime.UTC).isoformat(timespec='seconds').replace('+00:00', 'Z')
 old = P.get('messages', [])
 old += [dict(at=now, text=m) for m in msgs + notes]
