@@ -41,6 +41,7 @@
 <main>
   <div class="row"><h1>Movie head-to-heads</h1><button class="small" id="refresh">Refresh</button></div>
   <div id="app"><div class="card muted"><span class="spin"></span>Loading…</div></div>
+  <div class="card" id="adds" hidden><div class="q">Add to your lists</div><div id="addlist"></div></div>
   <div class="card" id="msgs" hidden><div class="q">Recent updates</div><div id="msglist"></div></div>
   <div class="card"><div class="q">Download your ranking</div>
     <div class="row" style="justify-content:flex-start;flex-wrap:wrap">
@@ -100,8 +101,17 @@ function tokenScreen(err) {
   $('#savetok').onclick = () => { token = $('#tok').value.trim(); localStorage.setItem('mr_token', token); start(); };
 }
 
+function showAdds() {
+  const a = (data && data.adds) || [];
+  $('#adds').hidden = !a.length;
+  $('#addlist').innerHTML = a.map((x, i) => `<div class="msg"><b>${esc(x.name)}</b> (${esc(x.year)}) → <b>${esc(x.list)}</b><div class="muted">${esc(x.spot || '')}</div>
+    <div style="margin-top:6px"><button class="small" data-skip="${i}">Skip, doesn't belong</button></div></div>`).join('') +
+    '<div class="muted" style="margin-top:8px">These disappear on their own the morning after you add them on Letterboxd.</div>';
+  document.querySelectorAll('[data-skip]').forEach(b => b.onclick = () => submit({ type: 'skip-add', id: a[+b.dataset.skip].id }));
+}
+
 function render() {
-  showMsgs();
+  showMsgs(); showAdds();
   if (waitingFor) {
     $('#app').innerHTML = `<div class="card"><span class="spin"></span>Saved. Updating your ranking… (about a minute)</div>`;
     return;

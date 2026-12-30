@@ -36,6 +36,9 @@ if 'nothing new' not in di:
             out = run(*args).splitlines()
             add(f'Where {name} ({year}) can go', '\n'.join(out[:3] + [l for l in out if l.startswith('  #')][:40]), True)
 
+lc = run('listcheck.py')
+if 'no lists to add films to' not in lc:
+    add('Lists to add films to', lc + '\n\nThey are also on https://controlzee5.github.io/movie-rankings/ (tap Skip there if a film should not go on a list).', True)
 pe = run('pending.py')
 n = int(re.search(r'(\d+) question', pe).group(1)) if re.search(r'(\d+) question', pe) else 0
 if n: add('Questions for you', f'{n} question(s) waiting. Answer them at https://controlzee5.github.io/movie-rankings/', True)

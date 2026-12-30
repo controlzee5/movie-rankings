@@ -36,6 +36,13 @@ QF = D + 'queue.json'; queue = json.load(open(QF)) if os.path.exists(QF) else []
 msgs, report = [], []
 for f in sorted(glob.glob(D + 'answers/*.json')):
     a = json.load(open(f)); os.remove(f)
+    if a.get('type') == 'skip-add':
+        IG = D + 'list-ignore.json'; ig = set(json.load(open(IG))) if os.path.exists(IG) else set()
+        ig.add(a['id']); json.dump(sorted(ig), open(IG, 'w'), indent=1)
+        SG = D + 'list-suggestions.json'; sg = json.load(open(SG)) if os.path.exists(SG) else {}
+        x = sg.pop(a['id'], None); json.dump(sg, open(SG, 'w'), indent=1, ensure_ascii=False)
+        if x: msgs.append(f"OK, {x['name']} won't be suggested for {x['list']}.")
+        continue
     t = tasks.get(a.get('task_id'))
     if not t: msgs.append('An old answer was skipped because the question had already changed.'); continue
     if a['type'] == 'which':
@@ -69,6 +76,7 @@ notes = list(dict.fromkeys(notes))
 now = datetime.datetime.now(datetime.UTC).isoformat(timespec='seconds').replace('+00:00', 'Z')
 old = P.get('messages', [])
 old += [dict(at=now, text=m) for m in msgs + notes]
-json.dump(dict(at=now, tasks=tasks, messages=old[-30:]), open(D + 'pending.json', 'w'), ensure_ascii=False, indent=1)
+sug = json.load(open(D + 'list-suggestions.json')) if os.path.exists(D + 'list-suggestions.json') else {}
+json.dump(dict(at=now, tasks=tasks, messages=old[-30:], adds=[dict(id=k, **v) for k, v in sug.items()]), open(D + 'pending.json', 'w'), ensure_ascii=False, indent=1)
 open('report.md', 'w').write(('# Changes to make\n\n' + '\n\n'.join(report) + '\n') if report else '')
 print('\n'.join(msgs + notes) or 'nothing to apply'); print(f'{len(tasks)} question(s) waiting')

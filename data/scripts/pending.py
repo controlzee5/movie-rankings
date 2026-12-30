@@ -75,6 +75,8 @@ if __name__ == '__main__':
     msgs = old.get('messages', [])
     notes = list(dict.fromkeys(notes))
     msgs += [dict(at=datetime.datetime.now(datetime.UTC).replace(tzinfo=None).isoformat(timespec='seconds') + 'Z', text=n) for n in notes]
-    json.dump(dict(at=datetime.datetime.now(datetime.UTC).replace(tzinfo=None).isoformat(timespec='seconds') + 'Z', tasks=tasks, messages=msgs[-30:]),
+    sug = json.load(open(D + 'list-suggestions.json')) if os.path.exists(D + 'list-suggestions.json') else {}
+    json.dump(dict(at=datetime.datetime.now(datetime.UTC).replace(tzinfo=None).isoformat(timespec='seconds') + 'Z', tasks=tasks, messages=msgs[-30:],
+                   adds=[dict(id=k, **v) for k, v in sug.items()]),
               open(D + 'pending.json', 'w'), ensure_ascii=False, indent=1)
     print(f'{len(tasks)} question(s) waiting'); [print(n) for n in notes]
