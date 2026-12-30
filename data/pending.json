@@ -1,176 +1,6 @@
 {
- "at": "2026-12-30T03:52:36Z",
+ "at": "2026-12-30T03:55:49Z",
  "tasks": [
-  {
-   "id": "place:https://letterboxd.com/control_zee/film/dune-part-three/1/:4.0",
-   "type": "place",
-   "why": "new",
-   "rerate": false,
-   "film": {
-    "name": "Dune: Part Three",
-    "year": "2026",
-    "uri": "https://letterboxd.com/control_zee/film/dune-part-three/1/",
-    "rating": 4.0,
-    "pos": 0
-   },
-   "conflict": [],
-   "after": {
-    "name": "Love & Other Drugs",
-    "year": "2010",
-    "uri": "https://boxd.it/UIi",
-    "rating": 4.5
-   },
-   "hi": 241,
-   "candidates": [
-    {
-     "name": "Tenet",
-     "year": "2020",
-     "uri": "https://boxd.it/leq4",
-     "rating": 4.0,
-     "pos": 242
-    },
-    {
-     "name": "Apollo 13",
-     "year": "1995",
-     "uri": "https://boxd.it/2a6G",
-     "rating": 4.0,
-     "pos": 243
-    },
-    {
-     "name": "The Talented Mr. Ripley",
-     "year": "1999",
-     "uri": "https://boxd.it/2924",
-     "rating": 4.0,
-     "pos": 244
-    },
-    {
-     "name": "Mulholland Drive",
-     "year": "2001",
-     "uri": "https://boxd.it/297o",
-     "rating": 4.0,
-     "pos": 245
-    },
-    {
-     "name": "The Wizard of Oz",
-     "year": "1939",
-     "uri": "https://boxd.it/29Xu",
-     "rating": 4.0,
-     "pos": 246
-    },
-    {
-     "name": "Home Alone",
-     "year": "1990",
-     "uri": "https://boxd.it/29Fg",
-     "rating": 4.0,
-     "pos": 247
-    },
-    {
-     "name": "Troy",
-     "year": "2004",
-     "uri": "https://boxd.it/29TW",
-     "rating": 4.0,
-     "pos": 248
-    },
-    {
-     "name": "Die Hard",
-     "year": "1988",
-     "uri": "https://boxd.it/2a7u",
-     "rating": 4.0,
-     "pos": 249
-    },
-    {
-     "name": "E.T. the Extra-Terrestrial",
-     "year": "1982",
-     "uri": "https://boxd.it/2a1G",
-     "rating": 4.0,
-     "pos": 250
-    },
-    {
-     "name": "Close Encounters of the Third Kind",
-     "year": "1977",
-     "uri": "https://boxd.it/29u8",
-     "rating": 4.0,
-     "pos": 251
-    },
-    {
-     "name": "RoboCop",
-     "year": "1987",
-     "uri": "https://boxd.it/22Wu",
-     "rating": 4.0,
-     "pos": 252
-    },
-    {
-     "name": "Return of the Jedi",
-     "year": "1983",
-     "uri": "https://boxd.it/27Vm",
-     "rating": 4.0,
-     "pos": 253
-    },
-    {
-     "name": "The Last Duel",
-     "year": "2021",
-     "uri": "https://boxd.it/mQbe",
-     "rating": 4.0,
-     "pos": 254
-    },
-    {
-     "name": "Michael Clayton",
-     "year": "2007",
-     "uri": "https://boxd.it/2466",
-     "rating": 4.0,
-     "pos": 255
-    },
-    {
-     "name": "50 First Dates",
-     "year": "2004",
-     "uri": "https://boxd.it/285c",
-     "rating": 4.0,
-     "pos": 256
-    },
-    {
-     "name": "Blade Runner",
-     "year": "1982",
-     "uri": "https://boxd.it/2bcA",
-     "rating": 4.0,
-     "pos": 257
-    },
-    {
-     "name": "Scott Pilgrim vs. the World",
-     "year": "2010",
-     "uri": "https://boxd.it/1Aq6",
-     "rating": 4.0,
-     "pos": 258
-    },
-    {
-     "name": "Ocean's Eleven",
-     "year": "2001",
-     "uri": "https://boxd.it/2aZm",
-     "rating": 4.0,
-     "pos": 259
-    },
-    {
-     "name": "Grown Ups",
-     "year": "2010",
-     "uri": "https://boxd.it/169a",
-     "rating": 4.0,
-     "pos": 260
-    },
-    {
-     "name": "Thief",
-     "year": "1981",
-     "uri": "https://boxd.it/1TEc",
-     "rating": 4.0,
-     "pos": 261
-    },
-    {
-     "name": "Crouching Tiger, Hidden Dragon",
-     "year": "2000",
-     "uri": "https://boxd.it/2b1M",
-     "rating": 4.0,
-     "pos": 262
-    }
-   ]
-  },
   {
    "id": "place:https://letterboxd.com/control_zee/film/kramer-vs-kramer/:4.0",
    "type": "place",
@@ -333,2293 +163,2300 @@
      "pos": 261
     },
     {
+     "name": "Dune: Part Three",
+     "year": "2026",
+     "uri": "https://letterboxd.com/control_zee/film/dune-part-three/1/",
+     "rating": 4.0,
+     "pos": 262
+    },
+    {
      "name": "Crouching Tiger, Hidden Dragon",
      "year": "2000",
      "uri": "https://boxd.it/2b1M",
      "rating": 4.0,
-     "pos": 262
+     "pos": 263
     },
     {
      "name": "Blade Runner 2049",
      "year": "2017",
      "uri": "https://boxd.it/b8wK",
      "rating": 4.0,
-     "pos": 263
+     "pos": 264
     },
     {
      "name": "High and Low",
      "year": "1963",
      "uri": "https://boxd.it/1RSc",
      "rating": 4.0,
-     "pos": 264
+     "pos": 265
     },
     {
      "name": "The Nice Guys",
      "year": "2016",
      "uri": "https://boxd.it/94Hg",
      "rating": 4.0,
-     "pos": 265
+     "pos": 266
     },
     {
      "name": "Eternal Sunshine of the Spotless Mind",
      "year": "2004",
      "uri": "https://boxd.it/6YK",
      "rating": 4.0,
-     "pos": 266
+     "pos": 267
     },
     {
      "name": "Marie Antoinette",
      "year": "2006",
      "uri": "https://boxd.it/27Wa",
      "rating": 4.0,
-     "pos": 267
+     "pos": 268
     },
     {
      "name": "Captain America: The Winter Soldier",
      "year": "2014",
      "uri": "https://boxd.it/3r58",
      "rating": 4.0,
-     "pos": 268
+     "pos": 269
     },
     {
      "name": "Hamnet",
      "year": "2025",
      "uri": "https://boxd.it/woVy",
      "rating": 4.0,
-     "pos": 269
+     "pos": 270
     },
     {
      "name": "Beauty and the Beast",
      "year": "1991",
      "uri": "https://boxd.it/1XhG",
      "rating": 4.0,
-     "pos": 270
+     "pos": 271
     },
     {
      "name": "Moana",
      "year": "2016",
      "uri": "https://boxd.it/8tfY",
      "rating": 4.0,
-     "pos": 271
+     "pos": 272
     },
     {
      "name": "Déjà Vu",
      "year": "2006",
      "uri": "https://boxd.it/20PQ",
      "rating": 4.0,
-     "pos": 272
+     "pos": 273
     },
     {
      "name": "...And Justice for All",
      "year": "1979",
      "uri": "https://boxd.it/1IFI",
      "rating": 4.0,
-     "pos": 273
+     "pos": 274
     },
     {
      "name": "21 Jump Street",
      "year": "2012",
      "uri": "https://boxd.it/J0",
      "rating": 4.0,
-     "pos": 274
+     "pos": 275
     },
     {
      "name": "Mulan",
      "year": "1998",
      "uri": "https://boxd.it/1VFw",
      "rating": 4.0,
-     "pos": 275
+     "pos": 276
     },
     {
      "name": "Brother Bear",
      "year": "2003",
      "uri": "https://boxd.it/1Xjs",
      "rating": 4.0,
-     "pos": 276
+     "pos": 277
     },
     {
      "name": "Tangled",
      "year": "2010",
      "uri": "https://boxd.it/15gO",
      "rating": 4.0,
-     "pos": 277
+     "pos": 278
     },
     {
      "name": "Shrek 2",
      "year": "2004",
      "uri": "https://boxd.it/29z8",
      "rating": 4.0,
-     "pos": 278
+     "pos": 279
     },
     {
      "name": "The Emperor's New Groove",
      "year": "2000",
      "uri": "https://boxd.it/1Tey",
      "rating": 4.0,
-     "pos": 279
+     "pos": 280
     },
     {
      "name": "Big Hero 6",
      "year": "2014",
      "uri": "https://boxd.it/5rje",
      "rating": 4.0,
-     "pos": 280
+     "pos": 281
     },
     {
      "name": "The Jungle Book",
      "year": "1967",
      "uri": "https://boxd.it/1YY2",
      "rating": 4.0,
-     "pos": 281
+     "pos": 282
     },
     {
      "name": "Kill Bill: Vol. 1",
      "year": "2003",
      "uri": "https://boxd.it/70w",
      "rating": 4.0,
-     "pos": 282
+     "pos": 283
     },
     {
      "name": "Kill Bill: Vol. 2",
      "year": "2004",
      "uri": "https://boxd.it/2au4",
      "rating": 4.0,
-     "pos": 283
+     "pos": 284
     },
     {
      "name": "Fantastic Mr. Fox",
      "year": "2009",
      "uri": "https://boxd.it/1WyQ",
      "rating": 4.0,
-     "pos": 284
+     "pos": 285
     },
     {
      "name": "All the President's Men",
      "year": "1976",
      "uri": "https://boxd.it/29lU",
      "rating": 4.0,
-     "pos": 285
+     "pos": 286
     },
     {
      "name": "Princess Mononoke",
      "year": "1997",
      "uri": "https://boxd.it/2b4w",
      "rating": 4.0,
-     "pos": 286
+     "pos": 287
     },
     {
      "name": "The Terminator",
      "year": "1984",
      "uri": "https://boxd.it/2aQY",
      "rating": 4.0,
-     "pos": 287
+     "pos": 288
     },
     {
      "name": "My Old Ass",
      "year": "2024",
      "uri": "https://boxd.it/zLP0",
      "rating": 4.0,
-     "pos": 288
+     "pos": 289
     },
     {
      "name": "Step Brothers",
      "year": "2008",
      "uri": "https://boxd.it/1SsE",
      "rating": 4.0,
-     "pos": 289
+     "pos": 290
     },
     {
      "name": "Nosferatu",
      "year": "2024",
      "uri": "https://boxd.it/f5eG",
      "rating": 4.0,
-     "pos": 290
+     "pos": 291
     },
     {
      "name": "Anora",
      "year": "2024",
      "uri": "https://boxd.it/Egcw",
      "rating": 4.0,
-     "pos": 291
+     "pos": 292
     },
     {
      "name": "CODA",
      "year": "2021",
      "uri": "https://boxd.it/tbf4",
      "rating": 4.0,
-     "pos": 292
+     "pos": 293
     },
     {
      "name": "Man on Fire",
      "year": "2004",
      "uri": "https://boxd.it/1Yvk",
      "rating": 4.0,
-     "pos": 293
+     "pos": 294
     },
     {
      "name": "Pan's Labyrinth",
      "year": "2006",
      "uri": "https://boxd.it/28No",
      "rating": 4.0,
-     "pos": 294
+     "pos": 295
     },
     {
      "name": "Nightmare Alley",
      "year": "2021",
      "uri": "https://boxd.it/m0HC",
      "rating": 4.0,
-     "pos": 295
+     "pos": 296
     },
     {
      "name": "Baby Driver",
      "year": "2017",
      "uri": "https://boxd.it/bhF2",
      "rating": 4.0,
-     "pos": 296
+     "pos": 297
     },
     {
      "name": "Ratatouille",
      "year": "2007",
      "uri": "https://boxd.it/27ww",
      "rating": 4.0,
-     "pos": 297
+     "pos": 298
     },
     {
      "name": "The Thing",
      "year": "1982",
      "uri": "https://boxd.it/294O",
      "rating": 4.0,
-     "pos": 298
+     "pos": 299
     },
     {
      "name": "The Grand Budapest Hotel",
      "year": "2014",
      "uri": "https://boxd.it/3ZqO",
      "rating": 4.0,
-     "pos": 299
+     "pos": 300
     },
     {
      "name": "The Royal Tenenbaums",
      "year": "2001",
      "uri": "https://boxd.it/1YHU",
      "rating": 4.0,
-     "pos": 300
+     "pos": 301
     },
     {
      "name": "Happy Gilmore",
      "year": "1996",
      "uri": "https://boxd.it/1Yey",
      "rating": 4.0,
-     "pos": 301
+     "pos": 302
     },
     {
      "name": "The Sting",
      "year": "1973",
      "uri": "https://boxd.it/1Z5s",
      "rating": 4.0,
-     "pos": 302
+     "pos": 303
     },
     {
      "name": "Star Wars: The Force Awakens",
      "year": "2015",
      "uri": "https://boxd.it/4vru",
      "rating": 4.0,
-     "pos": 303
+     "pos": 304
     },
     {
      "name": "Cast Away",
      "year": "2000",
      "uri": "https://boxd.it/20i8",
      "rating": 4.0,
-     "pos": 304
+     "pos": 305
     },
     {
      "name": "Okja",
      "year": "2017",
      "uri": "https://boxd.it/dvXe",
      "rating": 4.0,
-     "pos": 305
+     "pos": 306
     },
     {
      "name": "First Man",
      "year": "2018",
      "uri": "https://boxd.it/cPym",
      "rating": 4.0,
-     "pos": 306
+     "pos": 307
     },
     {
      "name": "The World's End",
      "year": "2013",
      "uri": "https://boxd.it/3EiO",
      "rating": 4.0,
-     "pos": 307
+     "pos": 308
     },
     {
      "name": "Prometheus",
      "year": "2012",
      "uri": "https://boxd.it/2s9e",
      "rating": 4.0,
-     "pos": 308
+     "pos": 309
     },
     {
      "name": "Kubo and the Two Strings",
      "year": "2016",
      "uri": "https://boxd.it/a4wE",
      "rating": 4.0,
-     "pos": 309
+     "pos": 310
     },
     {
      "name": "John Wick",
      "year": "2014",
      "uri": "https://boxd.it/7dEc",
      "rating": 4.0,
-     "pos": 310
+     "pos": 311
     },
     {
      "name": "The Rock",
      "year": "1996",
      "uri": "https://boxd.it/1XM0",
      "rating": 4.0,
-     "pos": 311
+     "pos": 312
     },
     {
      "name": "Jerry Maguire",
      "year": "1996",
      "uri": "https://boxd.it/1YNS",
      "rating": 4.0,
-     "pos": 312
+     "pos": 313
     },
     {
      "name": "Lady Bird",
      "year": "2017",
      "uri": "https://boxd.it/dGNE",
      "rating": 4.0,
-     "pos": 313
+     "pos": 314
     },
     {
      "name": "The Devil Wears Prada",
      "year": "2006",
      "uri": "https://boxd.it/2awE",
      "rating": 4.0,
-     "pos": 314
+     "pos": 315
     },
     {
      "name": "Spider-Man: No Way Home",
      "year": "2021",
      "uri": "https://boxd.it/nwRw",
      "rating": 4.0,
-     "pos": 315
+     "pos": 316
     },
     {
      "name": "The Amazing Spider-Man",
      "year": "2012",
      "uri": "https://boxd.it/27PI",
      "rating": 4.0,
-     "pos": 316
+     "pos": 317
     },
     {
      "name": "Inside Man",
      "year": "2006",
      "uri": "https://boxd.it/2auS",
      "rating": 4.0,
-     "pos": 317
+     "pos": 318
     },
     {
      "name": "Barbie",
      "year": "2023",
      "uri": "https://boxd.it/bCLK",
      "rating": 4.0,
-     "pos": 318
+     "pos": 319
     },
     {
      "name": "The Martian",
      "year": "2015",
      "uri": "https://boxd.it/8SeG",
      "rating": 4.0,
-     "pos": 319
+     "pos": 320
     },
     {
      "name": "The Goonies",
      "year": "1985",
      "uri": "https://boxd.it/1YVC",
      "rating": 4.0,
-     "pos": 320
+     "pos": 321
     },
     {
      "name": "Rounders",
      "year": "1998",
      "uri": "https://boxd.it/1WMS",
      "rating": 4.0,
-     "pos": 321
+     "pos": 322
     },
     {
      "name": "Who Framed Roger Rabbit",
      "year": "1988",
      "uri": "https://boxd.it/29ry",
      "rating": 4.0,
-     "pos": 322
+     "pos": 323
     },
     {
      "name": "Speed",
      "year": "1994",
      "uri": "https://boxd.it/28qk",
      "rating": 4.0,
-     "pos": 323
+     "pos": 324
     },
     {
      "name": "Notting Hill",
      "year": "1999",
      "uri": "https://boxd.it/2aeK",
      "rating": 4.0,
-     "pos": 324
+     "pos": 325
     },
     {
      "name": "Paddington",
      "year": "2014",
      "uri": "https://boxd.it/3RKw",
      "rating": 4.0,
-     "pos": 325
+     "pos": 326
     },
     {
      "name": "The Dark Knight Rises",
      "year": "2012",
      "uri": "https://boxd.it/H3m",
      "rating": 4.0,
-     "pos": 326
+     "pos": 327
     },
     {
      "name": "F1",
      "year": "2025",
      "uri": "https://boxd.it/yjVM",
      "rating": 4.0,
-     "pos": 327
+     "pos": 328
     },
     {
      "name": "Her",
      "year": "2013",
      "uri": "https://boxd.it/4O24",
      "rating": 4.0,
-     "pos": 328
+     "pos": 329
     },
     {
      "name": "Guardians of the Galaxy",
      "year": "2014",
      "uri": "https://boxd.it/3VH2",
      "rating": 4.0,
-     "pos": 329
+     "pos": 330
     },
     {
      "name": "Superman",
      "year": "2025",
      "uri": "https://boxd.it/E9IU",
      "rating": 4.0,
-     "pos": 330
+     "pos": 331
     },
     {
      "name": "Basic Instinct",
      "year": "1992",
      "uri": "https://boxd.it/2asM",
      "rating": 4.0,
-     "pos": 331
+     "pos": 332
     },
     {
      "name": "The Karate Kid",
      "year": "1984",
      "uri": "https://boxd.it/27Wk",
      "rating": 4.0,
-     "pos": 332
+     "pos": 333
     },
     {
      "name": "Darkest Hour",
      "year": "2017",
      "uri": "https://boxd.it/dZZa",
      "rating": 4.0,
-     "pos": 333
+     "pos": 334
     },
     {
      "name": "Molly's Game",
      "year": "2017",
      "uri": "https://boxd.it/dSl8",
      "rating": 4.0,
-     "pos": 334
+     "pos": 335
     },
     {
      "name": "Father of the Bride",
      "year": "1991",
      "uri": "https://boxd.it/1SWY",
      "rating": 4.0,
-     "pos": 335
+     "pos": 336
     },
     {
      "name": "Avatar: Fire and Ash",
      "year": "2025",
      "uri": "https://boxd.it/2W7s",
      "rating": 4.0,
-     "pos": 336
+     "pos": 337
     },
     {
      "name": "True Lies",
      "year": "1994",
      "uri": "https://boxd.it/19pq",
      "rating": 4.0,
-     "pos": 337
+     "pos": 338
     },
     {
      "name": "Planes, Trains and Automobiles",
      "year": "1987",
      "uri": "https://boxd.it/26zE",
      "rating": 4.0,
-     "pos": 338
+     "pos": 339
     },
     {
      "name": "Cure",
      "year": "1997",
      "uri": "https://boxd.it/1blA",
      "rating": 4.0,
-     "pos": 339
+     "pos": 340
     },
     {
      "name": "Mission: Impossible – Ghost Protocol",
      "year": "2011",
      "uri": "https://boxd.it/psI",
      "rating": 4.0,
-     "pos": 340
+     "pos": 341
     },
     {
      "name": "Black Bag",
      "year": "2025",
      "uri": "https://boxd.it/KRbM",
      "rating": 4.0,
-     "pos": 341
+     "pos": 342
     },
     {
      "name": "Train Dreams",
      "year": "2025",
      "uri": "https://boxd.it/LdDo",
      "rating": 4.0,
-     "pos": 342
+     "pos": 343
     },
     {
      "name": "High Fidelity",
      "year": "2000",
      "uri": "https://boxd.it/2aMW",
      "rating": 4.0,
-     "pos": 343
+     "pos": 344
     },
     {
      "name": "Best in Show",
      "year": "2000",
      "uri": "https://boxd.it/1Pqq",
      "rating": 4.0,
-     "pos": 344
+     "pos": 345
     },
     {
      "name": "The Blair Witch Project",
      "year": "1999",
      "uri": "https://boxd.it/26ua",
      "rating": 4.0,
-     "pos": 345
+     "pos": 346
     },
     {
      "name": "The Iron Giant",
      "year": "1999",
      "uri": "https://boxd.it/1Wow",
      "rating": 4.0,
-     "pos": 346
+     "pos": 347
     },
     {
      "name": "Halloween",
      "year": "1978",
      "uri": "https://boxd.it/2wRu",
      "rating": 4.0,
-     "pos": 347
+     "pos": 348
     },
     {
      "name": "The Birdcage",
      "year": "1996",
      "uri": "https://boxd.it/1UTi",
      "rating": 4.0,
-     "pos": 348
+     "pos": 349
     },
     {
      "name": "Top Gun",
      "year": "1986",
      "uri": "https://boxd.it/29JC",
      "rating": 4.0,
-     "pos": 349
+     "pos": 350
     },
     {
      "name": "True Romance",
      "year": "1993",
      "uri": "https://boxd.it/2aBa",
      "rating": 4.0,
-     "pos": 350
+     "pos": 351
     },
     {
      "name": "Enemy of the State",
      "year": "1998",
      "uri": "https://boxd.it/1XME",
      "rating": 4.0,
-     "pos": 351
+     "pos": 352
     },
     {
      "name": "Three Billboards Outside Ebbing, Missouri",
      "year": "2017",
      "uri": "https://boxd.it/ceBS",
      "rating": 4.0,
-     "pos": 352
+     "pos": 353
     },
     {
      "name": "Den of Thieves",
      "year": "2018",
      "uri": "https://boxd.it/g17e",
      "rating": 4.0,
-     "pos": 353
+     "pos": 354
     },
     {
      "name": "Skyfall",
      "year": "2012",
      "uri": "https://boxd.it/17Fc",
      "rating": 4.0,
-     "pos": 354
+     "pos": 355
     },
     {
      "name": "Beetlejuice",
      "year": "1988",
      "uri": "https://boxd.it/24QI",
      "rating": 4.0,
-     "pos": 355
+     "pos": 356
     },
     {
      "name": "Hot Fuzz",
      "year": "2007",
      "uri": "https://boxd.it/2416",
      "rating": 4.0,
-     "pos": 356
+     "pos": 357
     },
     {
      "name": "Snatch",
      "year": "2000",
      "uri": "https://boxd.it/2b7U",
      "rating": 4.0,
-     "pos": 357
+     "pos": 358
     },
     {
      "name": "Guy Ritchie's The Covenant",
      "year": "2023",
      "uri": "https://boxd.it/xjcK",
      "rating": 4.0,
-     "pos": 358
+     "pos": 359
     },
     {
      "name": "The Town",
      "year": "2010",
      "uri": "https://boxd.it/1zyS",
      "rating": 4.0,
-     "pos": 359
+     "pos": 360
     },
     {
      "name": "The Sixth Sense",
      "year": "1999",
      "uri": "https://boxd.it/29Js",
      "rating": 4.0,
-     "pos": 360
+     "pos": 361
     },
     {
      "name": "Signs",
      "year": "2002",
      "uri": "https://boxd.it/26t2",
      "rating": 4.0,
-     "pos": 361
+     "pos": 362
     },
     {
      "name": "Iron Man",
      "year": "2008",
      "uri": "https://boxd.it/28dA",
      "rating": 4.0,
-     "pos": 362
+     "pos": 363
     },
     {
      "name": "Black Panther",
      "year": "2018",
      "uri": "https://boxd.it/8MHs",
      "rating": 4.0,
-     "pos": 363
+     "pos": 364
     },
     {
      "name": "Onward",
      "year": "2020",
      "uri": "https://boxd.it/io92",
      "rating": 4.0,
-     "pos": 364
+     "pos": 365
     },
     {
      "name": "Pacific Rim",
      "year": "2013",
      "uri": "https://boxd.it/2cB2",
      "rating": 4.0,
-     "pos": 365
+     "pos": 366
     },
     {
      "name": "Rental Family",
      "year": "2025",
      "uri": "https://boxd.it/JQOw",
      "rating": 4.0,
-     "pos": 366
+     "pos": 367
     },
     {
      "name": "It Was Just an Accident",
      "year": "2025",
      "uri": "https://boxd.it/TX2k",
      "rating": 4.0,
-     "pos": 367
+     "pos": 368
     },
     {
      "name": "Caught Stealing",
      "year": "2025",
      "uri": "https://boxd.it/LnyS",
      "rating": 4.0,
-     "pos": 368
+     "pos": 369
     },
     {
      "name": "Requiem for a Dream",
      "year": "2000",
      "uri": "https://boxd.it/29VI",
      "rating": 4.0,
-     "pos": 369
+     "pos": 370
     },
     {
      "name": "Crazy, Stupid, Love.",
      "year": "2011",
      "uri": "https://boxd.it/D9A",
      "rating": 4.0,
-     "pos": 370
+     "pos": 371
     },
     {
      "name": "Stand by Me",
      "year": "1986",
      "uri": "https://boxd.it/2aOe",
      "rating": 4.0,
-     "pos": 371
+     "pos": 372
     },
     {
      "name": "American Fiction",
      "year": "2023",
      "uri": "https://boxd.it/DYHm",
      "rating": 4.0,
-     "pos": 372
+     "pos": 373
     },
     {
      "name": "American Psycho",
      "year": "2000",
      "uri": "https://boxd.it/28Vs",
      "rating": 4.0,
-     "pos": 373
+     "pos": 374
     },
     {
      "name": "Total Recall",
      "year": "1990",
      "uri": "https://boxd.it/29qK",
      "rating": 4.0,
-     "pos": 374
+     "pos": 375
     },
     {
      "name": "Tropic Thunder",
      "year": "2008",
      "uri": "https://boxd.it/20WM",
      "rating": 4.0,
-     "pos": 375
+     "pos": 376
     },
     {
      "name": "Argo",
      "year": "2012",
      "uri": "https://boxd.it/2czU",
      "rating": 4.0,
-     "pos": 376
+     "pos": 377
     },
     {
      "name": "The Host",
      "year": "2006",
      "uri": "https://boxd.it/28ZY",
      "rating": 4.0,
-     "pos": 377
+     "pos": 378
     },
     {
      "name": "Mother",
      "year": "2009",
      "uri": "https://boxd.it/1m9g",
      "rating": 4.0,
-     "pos": 378
+     "pos": 379
     },
     {
      "name": "Uncut Gems",
      "year": "2019",
      "uri": "https://boxd.it/gXGc",
      "rating": 4.0,
-     "pos": 379
+     "pos": 380
     },
     {
      "name": "Greyhound",
      "year": "2020",
      "uri": "https://boxd.it/iIaE",
      "rating": 4.0,
-     "pos": 380
+     "pos": 381
     },
     {
      "name": "Starship Troopers",
      "year": "1997",
      "uri": "https://boxd.it/2a7k",
      "rating": 4.0,
-     "pos": 381
+     "pos": 382
     },
     {
      "name": "The Raid",
      "year": "2011",
      "uri": "https://boxd.it/3hBy",
      "rating": 4.0,
-     "pos": 382
+     "pos": 383
     },
     {
      "name": "Women Talking",
      "year": "2022",
      "uri": "https://boxd.it/tdq4",
      "rating": 4.0,
-     "pos": 383
+     "pos": 384
     },
     {
      "name": "TÁR",
      "year": "2022",
      "uri": "https://boxd.it/uNIA",
      "rating": 4.0,
-     "pos": 384
+     "pos": 385
     },
     {
      "name": "Us",
      "year": "2019",
      "uri": "https://boxd.it/gnV6",
      "rating": 4.0,
-     "pos": 385
+     "pos": 386
     },
     {
      "name": "Kingdom of Heaven",
      "year": "2005",
      "uri": "https://boxd.it/28Gs",
      "rating": 4.0,
-     "pos": 386
+     "pos": 387
     },
     {
      "name": "Planet of the Apes",
      "year": "1968",
      "uri": "https://boxd.it/29p8",
      "rating": 4.0,
-     "pos": 387
+     "pos": 388
     },
     {
      "name": "Scream",
      "year": "1996",
      "uri": "https://boxd.it/24EC",
      "rating": 4.0,
-     "pos": 388
+     "pos": 389
     },
     {
      "name": "In Bruges",
      "year": "2008",
      "uri": "https://boxd.it/20n8",
      "rating": 4.0,
-     "pos": 389
+     "pos": 390
     },
     {
      "name": "Alien: Covenant",
      "year": "2017",
      "uri": "https://boxd.it/49UY",
      "rating": 4.0,
-     "pos": 390
+     "pos": 391
     },
     {
      "name": "You've Got Mail",
      "year": "1998",
      "uri": "https://boxd.it/1Yye",
      "rating": 4.0,
-     "pos": 391
+     "pos": 392
     },
     {
      "name": "The Imitation Game",
      "year": "2014",
      "uri": "https://boxd.it/6aig",
      "rating": 4.0,
-     "pos": 392
+     "pos": 393
     },
     {
      "name": "Anchorman: The Legend of Ron Burgundy",
      "year": "2004",
      "uri": "https://boxd.it/1ZVo",
      "rating": 4.0,
-     "pos": 393
+     "pos": 394
     },
     {
      "name": "The Big Short",
      "year": "2015",
      "uri": "https://boxd.it/ajZw",
      "rating": 4.0,
-     "pos": 394
+     "pos": 395
     },
     {
      "name": "Annihilation",
      "year": "2018",
      "uri": "https://boxd.it/9yzm",
      "rating": 4.0,
-     "pos": 395
+     "pos": 396
     },
     {
      "name": "Disclosure Day",
      "year": "2026",
      "uri": "https://boxd.it/MDJY",
      "rating": 4.0,
-     "pos": 396
+     "pos": 397
     },
     {
      "name": "Resident Evil",
      "year": "2026",
      "uri": "https://boxd.it/SEXE",
      "rating": 4.0,
-     "pos": 397
+     "pos": 398
     },
     {
      "name": "The Invite",
      "year": "2026",
      "uri": "https://boxd.it/zRNY",
      "rating": 4.0,
-     "pos": 398
+     "pos": 399
     },
     {
      "name": "Teenage Sex and Death at Camp Miasma",
      "year": "2026",
      "uri": "https://boxd.it/L9GS",
      "rating": 4.0,
-     "pos": 399
+     "pos": 400
     },
     {
      "name": "Primetime",
      "year": "2026",
      "uri": "https://boxd.it/QX5s",
      "rating": 4.0,
-     "pos": 400
+     "pos": 401
     },
     {
      "name": "Tuner",
      "year": "2025",
      "uri": "https://boxd.it/POtS",
      "rating": 4.0,
-     "pos": 401
+     "pos": 402
     },
     {
      "name": "Tony",
      "year": "2026",
      "uri": "https://boxd.it/OJaa",
      "rating": 4.0,
-     "pos": 402
+     "pos": 403
     },
     {
      "name": "The Further Mis-Adventures of Cliff Booth",
      "year": "2026",
      "uri": "https://letterboxd.com/control_zee/film/the-further-mis-adventures-of-cliff-booth/",
      "rating": 4.0,
-     "pos": 403
+     "pos": 404
     },
     {
      "name": "Mystic River",
      "year": "2003",
      "uri": "https://boxd.it/2aAG",
      "rating": 4.0,
-     "pos": 404
+     "pos": 405
     },
     {
      "name": "The Witch",
      "year": "2015",
      "uri": "https://boxd.it/9X0m",
      "rating": 4.0,
-     "pos": 405
+     "pos": 406
     },
     {
      "name": "Hoop Dreams",
      "year": "1994",
      "uri": "https://boxd.it/1Opc",
      "rating": 4.0,
-     "pos": 406
+     "pos": 407
     },
     {
      "name": "Paper Tiger",
      "year": "2026",
      "uri": "https://letterboxd.com/control_zee/film/paper-tiger-2026/",
      "rating": 4.0,
-     "pos": 407
+     "pos": 408
     },
     {
      "name": "Your Mother Your Mother Your Mother",
      "year": "2026",
      "uri": "https://boxd.it/TbtC",
      "rating": 4.0,
-     "pos": 408
+     "pos": 409
     },
     {
      "name": "Your Name.",
      "year": "2016",
      "uri": "https://boxd.it/cUqs",
      "rating": 4.0,
-     "pos": 409
+     "pos": 410
     },
     {
      "name": "The Iron Claw",
      "year": "2023",
      "uri": "https://boxd.it/w5Pm",
      "rating": 4.0,
-     "pos": 410
+     "pos": 411
     },
     {
      "name": "Silence",
      "year": "2016",
      "uri": "https://boxd.it/2cAo",
      "rating": 4.0,
-     "pos": 411
+     "pos": 412
     },
     {
      "name": "Donnie Darko",
      "year": "2001",
      "uri": "https://boxd.it/2b2A",
      "rating": 4.0,
-     "pos": 412
+     "pos": 413
     },
     {
      "name": "Before Sunrise",
      "year": "1995",
      "uri": "https://boxd.it/2bcU",
      "rating": 4.0,
-     "pos": 413
+     "pos": 414
     },
     {
      "name": "Puss in Boots: The Last Wish",
      "year": "2022",
      "uri": "https://boxd.it/aaie",
      "rating": 4.0,
-     "pos": 414
+     "pos": 415
     },
     {
      "name": "Everybody Wants Some!!",
      "year": "2016",
      "uri": "https://boxd.it/9mgM",
      "rating": 4.0,
-     "pos": 415
+     "pos": 416
     },
     {
      "name": "Teenage Mutant Ninja Turtles: Mutant Mayhem",
      "year": "2023",
      "uri": "https://boxd.it/mK0a",
      "rating": 4.0,
-     "pos": 416
+     "pos": 417
     },
     {
      "name": "Frances Ha",
      "year": "2012",
      "uri": "https://boxd.it/41Xg",
      "rating": 4.0,
-     "pos": 417
+     "pos": 418
     },
     {
      "name": "Isle of Dogs",
      "year": "2018",
      "uri": "https://boxd.it/dZrW",
      "rating": 4.0,
-     "pos": 418
+     "pos": 419
     },
     {
      "name": "The Color of Money",
      "year": "1986",
      "uri": "https://boxd.it/1SSM",
      "rating": 4.0,
-     "pos": 419
+     "pos": 420
     },
     {
      "name": "The Aviator",
      "year": "2004",
      "uri": "https://boxd.it/26BU",
      "rating": 4.0,
-     "pos": 420
+     "pos": 421
     },
     {
      "name": "He Got Game",
      "year": "1998",
      "uri": "https://boxd.it/1YBs",
      "rating": 4.0,
-     "pos": 421
+     "pos": 422
     },
     {
      "name": "Sunshine",
      "year": "2007",
      "uri": "https://boxd.it/28Xy",
      "rating": 4.0,
-     "pos": 422
+     "pos": 423
     },
     {
      "name": "Willy Wonka & the Chocolate Factory",
      "year": "1971",
      "uri": "https://boxd.it/2aLu",
      "rating": 4.0,
-     "pos": 423
+     "pos": 424
     },
     {
      "name": "The Irishman",
      "year": "2019",
      "uri": "https://boxd.it/dYOq",
      "rating": 4.0,
-     "pos": 424
+     "pos": 425
     },
     {
      "name": "Spider-Man: Homecoming",
      "year": "2017",
      "uri": "https://boxd.it/aboM",
      "rating": 4.0,
-     "pos": 425
+     "pos": 426
     },
     {
      "name": "Casino",
      "year": "1995",
      "uri": "https://boxd.it/2ads",
      "rating": 4.0,
-     "pos": 426
+     "pos": 427
     },
     {
      "name": "The Furious",
      "year": "2025",
      "uri": "https://boxd.it/MQuM",
      "rating": 4.0,
-     "pos": 427
+     "pos": 428
     },
     {
      "name": "The Social Reckoning",
      "year": "2026",
      "uri": "https://boxd.it/MRPQ",
      "rating": 4.0,
-     "pos": 428
+     "pos": 429
     },
     {
      "name": "Harry Potter and the Order of the Phoenix",
      "year": "2007",
      "uri": "https://boxd.it/29Qe",
      "rating": 4.0,
-     "pos": 429
+     "pos": 430
     },
     {
      "name": "Burn After Reading",
      "year": "2008",
      "uri": "https://boxd.it/23BW",
      "rating": 4.0,
-     "pos": 430
+     "pos": 431
     },
     {
      "name": "Blue Velvet",
      "year": "1986",
      "uri": "https://boxd.it/29BI",
      "rating": 4.0,
-     "pos": 431
+     "pos": 432
     },
     {
      "name": "Pressure",
      "year": "2026",
      "uri": "https://boxd.it/Oj4A",
      "rating": 4.0,
-     "pos": 432
+     "pos": 433
     },
     {
      "name": "Shrek",
      "year": "2001",
      "uri": "https://boxd.it/29zi",
      "rating": 4.0,
-     "pos": 433
+     "pos": 434
     },
     {
      "name": "X-Men: Days of Future Past",
      "year": "2014",
      "uri": "https://boxd.it/4aRw",
      "rating": 4.0,
-     "pos": 434
+     "pos": 435
     },
     {
      "name": "True Grit",
      "year": "2010",
      "uri": "https://boxd.it/Sog",
      "rating": 4.0,
-     "pos": 435
+     "pos": 436
     },
     {
      "name": "A Serious Man",
      "year": "2009",
      "uri": "https://boxd.it/1RFW",
      "rating": 4.0,
-     "pos": 436
+     "pos": 437
     },
     {
      "name": "The Princess Bride",
      "year": "1987",
      "uri": "https://boxd.it/26EY",
      "rating": 4.0,
-     "pos": 437
+     "pos": 438
     },
     {
      "name": "Ink",
      "year": "2026",
      "uri": "https://letterboxd.com/control_zee/film/ink-2026/",
      "rating": 4.0,
-     "pos": 438
+     "pos": 439
     },
     {
      "name": "Deadpool",
      "year": "2016",
      "uri": "https://boxd.it/9fOC",
      "rating": 4.0,
-     "pos": 439
+     "pos": 440
     },
     {
      "name": "Pain & Gain",
      "year": "2013",
      "uri": "https://boxd.it/4lp4",
      "rating": 4.0,
-     "pos": 440
+     "pos": 441
     },
     {
      "name": "It Follows",
      "year": "2014",
      "uri": "https://boxd.it/87wo",
      "rating": 4.0,
-     "pos": 441
+     "pos": 442
     },
     {
      "name": "Spider-Man: Brand New Day",
      "year": "2026",
      "uri": "https://boxd.it/ACJE",
      "rating": 4.0,
-     "pos": 442
+     "pos": 443
     },
     {
      "name": "La Bola Negra",
      "year": "2026",
      "uri": "https://letterboxd.com/control_zee/film/la-bola-negra/",
      "rating": 4.0,
-     "pos": 443
+     "pos": 444
     },
     {
      "name": "Project Hail Mary",
      "year": "2026",
      "uri": "https://boxd.it/pEeQ",
      "rating": 4.0,
-     "pos": 444
+     "pos": 445
     },
     {
      "name": "Good Time",
      "year": "2017",
      "uri": "https://boxd.it/fcFu",
      "rating": 4.0,
-     "pos": 445
+     "pos": 446
     },
     {
      "name": "The Sandlot",
      "year": "1993",
      "uri": "https://boxd.it/1TDy",
      "rating": 4.0,
-     "pos": 446
+     "pos": 447
     },
     {
      "name": "Black Swan",
      "year": "2010",
      "uri": "https://boxd.it/Sw0",
      "rating": 4.0,
-     "pos": 447
+     "pos": 448
     },
     {
      "name": "The Graduate",
      "year": "1967",
      "uri": "https://boxd.it/18Im",
      "rating": 4.0,
-     "pos": 448
+     "pos": 449
     },
     {
      "name": "Drive",
      "year": "2011",
      "uri": "https://boxd.it/IG",
      "rating": 4.0,
-     "pos": 449
+     "pos": 450
     },
     {
      "name": "Once Upon a Time in America",
      "year": "1984",
      "uri": "https://boxd.it/2aCs",
      "rating": 4.0,
-     "pos": 450
+     "pos": 451
     },
     {
      "name": "John Wick: Chapter 3 – Parabellum",
      "year": "2019",
      "uri": "https://boxd.it/gmFw",
      "rating": 4.0,
-     "pos": 451
+     "pos": 452
     },
     {
      "name": "Little Women",
      "year": "2019",
      "uri": "https://boxd.it/aSVk",
      "rating": 4.0,
-     "pos": 452
+     "pos": 453
     },
     {
      "name": "Rosemary's Baby",
      "year": "1968",
      "uri": "https://boxd.it/29zM",
      "rating": 4.0,
-     "pos": 453
+     "pos": 454
     },
     {
      "name": "Rocky IV",
      "year": "1985",
      "uri": "https://boxd.it/28T2",
      "rating": 4.0,
-     "pos": 454
+     "pos": 455
     },
     {
      "name": "Creed III",
      "year": "2023",
      "uri": "https://boxd.it/pf68",
      "rating": 4.0,
-     "pos": 455
+     "pos": 456
     },
     {
      "name": "A Quiet Place",
      "year": "2018",
      "uri": "https://boxd.it/fVJQ",
      "rating": 4.0,
-     "pos": 456
+     "pos": 457
     },
     {
      "name": "Mrs. Doubtfire",
      "year": "1993",
      "uri": "https://boxd.it/29Cw",
      "rating": 4.0,
-     "pos": 457
+     "pos": 458
     },
     {
      "name": "Point Break",
      "year": "1991",
      "uri": "https://boxd.it/2958",
      "rating": 4.0,
-     "pos": 458
+     "pos": 459
     },
     {
      "name": "Moon",
      "year": "2009",
      "uri": "https://boxd.it/1IGQ",
      "rating": 4.0,
-     "pos": 459
+     "pos": 460
     },
     {
      "name": "Clerks",
      "year": "1994",
      "uri": "https://boxd.it/2706",
      "rating": 4.0,
-     "pos": 460
+     "pos": 461
     },
     {
      "name": "War for the Planet of the Apes",
      "year": "2017",
      "uri": "https://boxd.it/8FE2",
      "rating": 4.0,
-     "pos": 461
+     "pos": 462
     },
     {
      "name": "Unstoppable",
      "year": "2010",
      "uri": "https://boxd.it/SVO",
      "rating": 4.0,
-     "pos": 462
+     "pos": 463
     },
     {
      "name": "Ponyo",
      "year": "2008",
      "uri": "https://boxd.it/1S0A",
      "rating": 4.0,
-     "pos": 463
+     "pos": 464
     },
     {
      "name": "Dark Waters",
      "year": "2019",
      "uri": "https://boxd.it/kaYu",
      "rating": 4.0,
-     "pos": 464
+     "pos": 465
     },
     {
      "name": "The Muppet Christmas Carol",
      "year": "1992",
      "uri": "https://boxd.it/1WgC",
      "rating": 4.0,
-     "pos": 465
+     "pos": 466
     },
     {
      "name": "No Time to Die",
      "year": "2021",
      "uri": "https://boxd.it/cPX2",
      "rating": 4.0,
-     "pos": 466
+     "pos": 467
     },
     {
      "name": "The Mitchells vs. the Machines",
      "year": "2021",
      "uri": "https://boxd.it/i7xm",
      "rating": 4.0,
-     "pos": 467
+     "pos": 468
     },
     {
      "name": "West Side Story",
      "year": "2021",
      "uri": "https://boxd.it/iwt0",
      "rating": 4.0,
-     "pos": 468
+     "pos": 469
     },
     {
      "name": "The Fabelmans",
      "year": "2022",
      "uri": "https://boxd.it/ugoM",
      "rating": 4.0,
-     "pos": 469
+     "pos": 470
     },
     {
      "name": "Glass Onion",
      "year": "2022",
      "uri": "https://boxd.it/oCkK",
      "rating": 4.0,
-     "pos": 470
+     "pos": 471
     },
     {
      "name": "Decision to Leave",
      "year": "2022",
      "uri": "https://boxd.it/qp9e",
      "rating": 4.0,
-     "pos": 471
+     "pos": 472
     },
     {
      "name": "I Play Rocky",
      "year": "2026",
      "uri": "https://letterboxd.com/control_zee/film/i-play-rocky/",
      "rating": 4.0,
-     "pos": 472
+     "pos": 473
     },
     {
      "name": "The Woman King",
      "year": "2022",
      "uri": "https://boxd.it/r9a8",
      "rating": 4.0,
-     "pos": 473
+     "pos": 474
     },
     {
      "name": "Barbarian",
      "year": "2022",
      "uri": "https://boxd.it/yohi",
      "rating": 4.0,
-     "pos": 474
+     "pos": 475
     },
     {
      "name": "Thirteen Lives",
      "year": "2022",
      "uri": "https://boxd.it/q7O4",
      "rating": 4.0,
-     "pos": 475
+     "pos": 476
     },
     {
      "name": "How the Grinch Stole Christmas",
      "year": "2000",
      "uri": "https://boxd.it/1ZHQ",
      "rating": 4.0,
-     "pos": 476
+     "pos": 477
     },
     {
      "name": "The Adventures of Tintin",
      "year": "2011",
      "uri": "https://boxd.it/1Irc",
      "rating": 4.0,
-     "pos": 477
+     "pos": 478
     },
     {
      "name": "Juror #2",
      "year": "2024",
      "uri": "https://boxd.it/FRwU",
      "rating": 4.0,
-     "pos": 478
+     "pos": 479
     },
     {
      "name": "Trap",
      "year": "2024",
      "uri": "https://boxd.it/D4nK",
      "rating": 4.0,
-     "pos": 479
+     "pos": 480
     },
     {
      "name": "Heretic",
      "year": "2024",
      "uri": "https://boxd.it/H1lY",
      "rating": 4.0,
-     "pos": 480
+     "pos": 481
     },
     {
      "name": "Hit Man",
      "year": "2023",
      "uri": "https://boxd.it/ANB2",
      "rating": 4.0,
-     "pos": 481
+     "pos": 482
     },
     {
      "name": "Strange Darling",
      "year": "2023",
      "uri": "https://boxd.it/CVIk",
      "rating": 4.0,
-     "pos": 482
+     "pos": 483
     },
     {
      "name": "BlackBerry",
      "year": "2023",
      "uri": "https://boxd.it/CoVK",
      "rating": 4.0,
-     "pos": 483
+     "pos": 484
     },
     {
      "name": "Coherence",
      "year": "2013",
      "uri": "https://boxd.it/6xza",
      "rating": 4.0,
-     "pos": 484
+     "pos": 485
     },
     {
      "name": "WarGames",
      "year": "1983",
      "uri": "https://boxd.it/29qU",
      "rating": 4.0,
-     "pos": 485
+     "pos": 486
     },
     {
      "name": "The Fighter",
      "year": "2010",
      "uri": "https://boxd.it/PP4",
      "rating": 4.0,
-     "pos": 486
+     "pos": 487
     },
     {
      "name": "Unbreakable",
      "year": "2000",
      "uri": "https://boxd.it/1XV2",
      "rating": 4.0,
-     "pos": 487
+     "pos": 488
     },
     {
      "name": "Paths of Glory",
      "year": "1957",
      "uri": "https://boxd.it/29b6",
      "rating": 4.0,
-     "pos": 488
+     "pos": 489
     },
     {
      "name": "Something's Gotta Give",
      "year": "2003",
      "uri": "https://boxd.it/21gC",
      "rating": 4.0,
-     "pos": 489
+     "pos": 490
     },
     {
      "name": "X-Men: First Class",
      "year": "2011",
      "uri": "https://boxd.it/FOA",
      "rating": 4.0,
-     "pos": 490
+     "pos": 491
     },
     {
      "name": "Gravity",
      "year": "2013",
      "uri": "https://boxd.it/GZY",
      "rating": 4.0,
-     "pos": 491
+     "pos": 492
     },
     {
      "name": "The Wind Rises",
      "year": "2013",
      "uri": "https://boxd.it/4JQS",
      "rating": 4.0,
-     "pos": 492
+     "pos": 493
     },
     {
      "name": "Castle in the Sky",
      "year": "1986",
      "uri": "https://boxd.it/1W4G",
      "rating": 4.0,
-     "pos": 493
+     "pos": 494
     },
     {
      "name": "The Boy and the Heron",
      "year": "2023",
      "uri": "https://boxd.it/ipeM",
      "rating": 4.0,
-     "pos": 494
+     "pos": 495
     },
     {
      "name": "Ghost in the Shell",
      "year": "1995",
      "uri": "https://boxd.it/1YYc",
      "rating": 4.0,
-     "pos": 495
+     "pos": 496
     },
     {
      "name": "The Land Before Time",
      "year": "1988",
      "uri": "https://boxd.it/1Sr2",
      "rating": 4.0,
-     "pos": 496
+     "pos": 497
     },
     {
      "name": "Ferris Bueller's Day Off",
      "year": "1986",
      "uri": "https://boxd.it/1YPY",
      "rating": 4.0,
-     "pos": 497
+     "pos": 498
     },
     {
      "name": "BlacKkKlansman",
      "year": "2018",
      "uri": "https://boxd.it/hxL8",
      "rating": 4.0,
-     "pos": 498
+     "pos": 499
     },
     {
      "name": "Donnie Brasco",
      "year": "1997",
      "uri": "https://boxd.it/1YRA",
      "rating": 4.0,
-     "pos": 499
+     "pos": 500
     },
     {
      "name": "Fjord",
      "year": "2026",
      "uri": "https://letterboxd.com/control_zee/film/fjord-2026/",
      "rating": 4.0,
-     "pos": 500
+     "pos": 501
     },
     {
      "name": "Death Proof",
      "year": "2007",
      "uri": "https://boxd.it/27GG",
      "rating": 4.0,
-     "pos": 501
+     "pos": 502
     },
     {
      "name": "Resurrection",
      "year": "2025",
      "uri": "https://boxd.it/x9DG",
      "rating": 4.0,
-     "pos": 502
+     "pos": 503
     },
     {
      "name": "Wolfwalkers",
      "year": "2020",
      "uri": "https://boxd.it/fGrC",
      "rating": 4.0,
-     "pos": 503
+     "pos": 504
     },
     {
      "name": "Palm Springs",
      "year": "2020",
      "uri": "https://boxd.it/lCXQ",
      "rating": 4.0,
-     "pos": 504
+     "pos": 505
     },
     {
      "name": "3:10 to Yuma",
      "year": "2007",
      "uri": "https://boxd.it/23g0",
      "rating": 4.0,
-     "pos": 505
+     "pos": 506
     },
     {
      "name": "Minari",
      "year": "2020",
      "uri": "https://boxd.it/mL9M",
      "rating": 4.0,
-     "pos": 506
+     "pos": 507
     },
     {
      "name": "Backrooms",
      "year": "2026",
      "uri": "https://boxd.it/EY6W",
      "rating": 4.0,
-     "pos": 507
+     "pos": 508
     },
     {
      "name": "Jackass Number Two",
      "year": "2006",
      "uri": "https://boxd.it/1SyM",
      "rating": 4.0,
-     "pos": 508
+     "pos": 509
     },
     {
      "name": "Jackass 3D",
      "year": "2010",
      "uri": "https://boxd.it/1KpM",
      "rating": 4.0,
-     "pos": 509
+     "pos": 510
     },
     {
      "name": "Midnight Run",
      "year": "1988",
      "uri": "https://boxd.it/1ZnQ",
      "rating": 4.0,
-     "pos": 510
+     "pos": 511
     },
     {
      "name": "The Harder They Fall",
      "year": "2021",
      "uri": "https://boxd.it/mRCU",
      "rating": 4.0,
-     "pos": 511
+     "pos": 512
     },
     {
      "name": "Drive My Car",
      "year": "2021",
      "uri": "https://boxd.it/sv94",
      "rating": 4.0,
-     "pos": 512
+     "pos": 513
     },
     {
      "name": "Club Kid",
      "year": "2026",
      "uri": "https://letterboxd.com/control_zee/film/club-kid/",
      "rating": 4.0,
-     "pos": 513
+     "pos": 514
     },
     {
      "name": "The Lost Daughter",
      "year": "2021",
      "uri": "https://boxd.it/kgww",
      "rating": 4.0,
-     "pos": 514
+     "pos": 515
     },
     {
      "name": "All of Us Strangers",
      "year": "2023",
      "uri": "https://boxd.it/Bz3C",
      "rating": 4.0,
-     "pos": 515
+     "pos": 516
     },
     {
      "name": "Mission: Impossible – Dead Reckoning",
      "year": "2023",
      "uri": "https://boxd.it/l7zS",
      "rating": 4.0,
-     "pos": 516
+     "pos": 517
     },
     {
      "name": "Air",
      "year": "2023",
      "uri": "https://boxd.it/Arlc",
      "rating": 4.0,
-     "pos": 517
+     "pos": 518
     },
     {
      "name": "Nimona",
      "year": "2023",
      "uri": "https://boxd.it/Aiyc",
      "rating": 4.0,
-     "pos": 518
+     "pos": 519
     },
     {
      "name": "Shang-Chi and the Legend of the Ten Rings",
      "year": "2021",
      "uri": "https://boxd.it/kLDI",
      "rating": 4.0,
-     "pos": 519
+     "pos": 520
     },
     {
      "name": "The Drama",
      "year": "2026",
      "uri": "https://boxd.it/OA2w",
      "rating": 4.0,
-     "pos": 520
+     "pos": 521
     },
     {
      "name": "Shaun of the Dead",
      "year": "2004",
      "uri": "https://boxd.it/29J8",
      "rating": 4.0,
-     "pos": 521
+     "pos": 522
     },
     {
      "name": "Portrait of a Lady on Fire",
      "year": "2019",
      "uri": "https://boxd.it/jkPq",
      "rating": 4.0,
-     "pos": 522
+     "pos": 523
     },
     {
      "name": "Thunderbolts*",
      "year": "2025",
      "uri": "https://boxd.it/BfbQ",
      "rating": 4.0,
-     "pos": 523
+     "pos": 524
     },
     {
      "name": "The Rainmaker",
      "year": "1997",
      "uri": "https://boxd.it/1SD8",
      "rating": 4.0,
-     "pos": 524
+     "pos": 525
     },
     {
      "name": "28 Days Later",
      "year": "2002",
      "uri": "https://boxd.it/2aXU",
      "rating": 4.0,
-     "pos": 525
+     "pos": 526
     },
     {
      "name": "Rogue One: A Star Wars Story",
      "year": "2016",
      "uri": "https://boxd.it/aPvy",
      "rating": 4.0,
-     "pos": 526
+     "pos": 527
     },
     {
      "name": "Harry Potter and the Goblet of Fire",
      "year": "2005",
      "uri": "https://boxd.it/29Qo",
      "rating": 4.0,
-     "pos": 527
+     "pos": 528
     },
     {
      "name": "Thor: Ragnarok",
      "year": "2017",
      "uri": "https://boxd.it/8MHi",
      "rating": 4.0,
-     "pos": 528
+     "pos": 529
     },
     {
      "name": "The Fantastic 4: First Steps",
      "year": "2025",
      "uri": "https://boxd.it/mP6C",
      "rating": 4.0,
-     "pos": 529
+     "pos": 530
     },
     {
      "name": "Predator: Badlands",
      "year": "2025",
      "uri": "https://boxd.it/LeK6",
      "rating": 4.0,
-     "pos": 530
+     "pos": 531
     },
     {
      "name": "The Fall Guy",
      "year": "2024",
      "uri": "https://boxd.it/s0Bm",
      "rating": 4.0,
-     "pos": 531
+     "pos": 532
     },
     {
      "name": "Twinless",
      "year": "2025",
      "uri": "https://boxd.it/LkKc",
      "rating": 4.0,
-     "pos": 532
+     "pos": 533
     },
     {
      "name": "The Life of Chuck",
      "year": "2024",
      "uri": "https://boxd.it/vMTu",
      "rating": 4.0,
-     "pos": 533
+     "pos": 534
     },
     {
      "name": "September 5",
      "year": "2024",
      "uri": "https://boxd.it/JYsI",
      "rating": 4.0,
-     "pos": 534
+     "pos": 535
     },
     {
      "name": "Hard Truths",
      "year": "2024",
      "uri": "https://boxd.it/CiDq",
      "rating": 4.0,
-     "pos": 535
+     "pos": 536
     },
     {
      "name": "The Long Walk",
      "year": "2025",
      "uri": "https://boxd.it/mic8",
      "rating": 4.0,
-     "pos": 536
+     "pos": 537
     },
     {
      "name": "Bicycle Thieves",
      "year": "1948",
      "uri": "https://boxd.it/23hW",
      "rating": 4.0,
-     "pos": 537
+     "pos": 538
     },
     {
      "name": "Panic Room",
      "year": "2002",
      "uri": "https://boxd.it/2490",
      "rating": 4.0,
-     "pos": 538
+     "pos": 539
     },
     {
      "name": "Wind River",
      "year": "2017",
      "uri": "https://boxd.it/dR3i",
      "rating": 4.0,
-     "pos": 539
+     "pos": 540
     },
     {
      "name": "Sully",
      "year": "2016",
      "uri": "https://boxd.it/cD8Q",
      "rating": 4.0,
-     "pos": 540
+     "pos": 541
     },
     {
      "name": "Mississippi Burning",
      "year": "1988",
      "uri": "https://boxd.it/28r8",
      "rating": 4.0,
-     "pos": 541
+     "pos": 542
     },
     {
      "name": "Materialists",
      "year": "2025",
      "uri": "https://boxd.it/GZlW",
      "rating": 4.0,
-     "pos": 542
+     "pos": 543
     },
     {
      "name": "Mission: Impossible – The Final Reckoning",
      "year": "2025",
      "uri": "https://boxd.it/l7A2",
      "rating": 4.0,
-     "pos": 543
+     "pos": 544
     },
     {
      "name": "The Roses",
      "year": "2025",
      "uri": "https://boxd.it/MjnI",
      "rating": 4.0,
-     "pos": 544
+     "pos": 545
     },
     {
      "name": "Frankenstein",
      "year": "2025",
      "uri": "https://boxd.it/Ecsg",
      "rating": 4.0,
-     "pos": 545
+     "pos": 546
     },
     {
      "name": "The Shape of Water",
      "year": "2017",
      "uri": "https://boxd.it/dZ5m",
      "rating": 4.0,
-     "pos": 546
+     "pos": 547
     },
     {
      "name": "Toy Story 5",
      "year": "2026",
      "uri": "https://boxd.it/F06E",
      "rating": 4.0,
-     "pos": 547
+     "pos": 548
     },
     {
      "name": "Forrest Gump",
      "year": "1994",
      "uri": "https://boxd.it/728",
      "rating": 4.0,
-     "pos": 548
+     "pos": 549
     },
     {
      "name": "Million Dollar Baby",
      "year": "2004",
      "uri": "https://boxd.it/2bdI",
      "rating": 4.0,
-     "pos": 549
+     "pos": 550
     },
     {
      "name": "Birdman or (The Unexpected Virtue of Ignorance)",
      "year": "2014",
      "uri": "https://boxd.it/5RFA",
      "rating": 4.0,
-     "pos": 550
+     "pos": 551
     },
     {
      "name": "The Hurt Locker",
      "year": "2008",
      "uri": "https://boxd.it/1Soi",
      "rating": 4.0,
-     "pos": 551
+     "pos": 552
     },
     {
      "name": "12 Years a Slave",
      "year": "2013",
      "uri": "https://boxd.it/2D2e",
      "rating": 4.0,
-     "pos": 552
+     "pos": 553
     },
     {
      "name": "Infernal Affairs",
      "year": "2002",
      "uri": "https://boxd.it/1Vqw",
      "rating": 4.0,
-     "pos": 553
+     "pos": 554
     },
     {
      "name": "Friday",
      "year": "1995",
      "uri": "https://boxd.it/1VLO",
      "rating": 4.0,
-     "pos": 554
+     "pos": 555
     },
     {
      "name": "Alien: Romulus",
      "year": "2024",
      "uri": "https://boxd.it/zGqO",
      "rating": 4.0,
-     "pos": 555
+     "pos": 556
     },
     {
      "name": "In the Heat of the Night",
      "year": "1967",
      "uri": "https://boxd.it/1VLY",
      "rating": 4.0,
-     "pos": 556
+     "pos": 557
     },
     {
      "name": "The Only Living Pickpocket in New York",
      "year": "2026",
      "uri": "https://letterboxd.com/control_zee/film/the-only-living-pickpocket-in-new-york/",
      "rating": 4.0,
-     "pos": 557
+     "pos": 558
     },
     {
      "name": "The Peanut Butter Falcon",
      "year": "2019",
      "uri": "https://boxd.it/gzu2",
      "rating": 4.0,
-     "pos": 558
+     "pos": 559
     },
     {
      "name": "The Boy in the Striped Pyjamas",
      "year": "2008",
      "uri": "https://boxd.it/1NOK",
      "rating": 4.0,
-     "pos": 559
+     "pos": 560
     },
     {
      "name": "Miracle",
      "year": "2004",
      "uri": "https://boxd.it/1OmM",
      "rating": 4.0,
-     "pos": 560
+     "pos": 561
     },
     {
      "name": "Labyrinth",
      "year": "1986",
      "uri": "https://boxd.it/1POC",
      "rating": 4.0,
-     "pos": 561
+     "pos": 562
     },
     {
      "name": "Adventureland",
      "year": "2009",
      "uri": "https://boxd.it/1JTQ",
      "rating": 4.0,
-     "pos": 562
+     "pos": 563
     },
     {
      "name": "Warfare",
      "year": "2025",
      "uri": "https://boxd.it/LbRo",
      "rating": 4.0,
-     "pos": 563
+     "pos": 564
     },
     {
      "name": "Persona",
      "year": "1966",
      "uri": "https://boxd.it/29B4",
      "rating": 4.0,
-     "pos": 564
+     "pos": 565
     },
     {
      "name": "The Elephant Man",
      "year": "1980",
      "uri": "https://boxd.it/27LQ",
      "rating": 4.0,
-     "pos": 565
+     "pos": 566
     },
     {
      "name": "V for Vendetta",
      "year": "2005",
      "uri": "https://boxd.it/29Ik",
      "rating": 4.0,
-     "pos": 566
+     "pos": 567
     },
     {
      "name": "Spielberg",
      "year": "2017",
      "uri": "https://boxd.it/gIXC",
      "rating": 4.0,
-     "pos": 567
+     "pos": 568
     },
     {
      "name": "Born on the Fourth of July",
      "year": "1989",
      "uri": "https://boxd.it/26A8",
      "rating": 4.0,
-     "pos": 568
+     "pos": 569
     },
     {
      "name": "Instant Family",
      "year": "2018",
      "uri": "https://boxd.it/hHpQ",
      "rating": 4.0,
-     "pos": 569
+     "pos": 570
     },
     {
      "name": "Go",
      "year": "1999",
      "uri": "https://boxd.it/1YHA",
      "rating": 4.0,
-     "pos": 570
+     "pos": 571
     },
     {
      "name": "The Beast",
      "year": "2023",
      "uri": "https://boxd.it/yqmk",
      "rating": 4.0,
-     "pos": 571
+     "pos": 572
     },
     {
      "name": "Italianamerican",
      "year": "1974",
      "uri": "https://boxd.it/3deg",
      "rating": 4.0,
-     "pos": 572
+     "pos": 573
     },
     {
      "name": "Incredibles 2",
      "year": "2018",
      "uri": "https://boxd.it/7IPg",
      "rating": 4.0,
-     "pos": 573
+     "pos": 574
     },
     {
      "name": "Straight Outta Compton",
      "year": "2015",
      "uri": "https://boxd.it/8rMc",
      "rating": 4.0,
-     "pos": 574
+     "pos": 575
     },
     {
      "name": "End of Watch",
      "year": "2012",
      "uri": "https://boxd.it/2F5O",
      "rating": 4.0,
-     "pos": 575
+     "pos": 576
     },
     {
      "name": "Inside Out 2",
      "year": "2024",
      "uri": "https://boxd.it/CFrC",
      "rating": 4.0,
-     "pos": 576
+     "pos": 577
     },
     {
      "name": "Freaky Friday",
      "year": "2003",
      "uri": "https://boxd.it/1WwK",
      "rating": 4.0,
-     "pos": 577
+     "pos": 578
     },
     {
      "name": "Dirty Dancing",
      "year": "1987",
      "uri": "https://boxd.it/2baY",
      "rating": 4.0,
-     "pos": 578
+     "pos": 579
     },
     {
      "name": "I, Tonya",
      "year": "2017",
      "uri": "https://boxd.it/dzR0",
      "rating": 4.0,
-     "pos": 579
+     "pos": 580
     },
     {
      "name": "Jojo Rabbit",
      "year": "2019",
      "uri": "https://boxd.it/iEBG",
      "rating": 4.0,
-     "pos": 580
+     "pos": 581
     },
     {
      "name": "A Nightmare on Elm Street",
      "year": "1984",
      "uri": "https://boxd.it/2aw0",
      "rating": 4.0,
-     "pos": 581
+     "pos": 582
     },
     {
      "name": "The Double",
      "year": "2013",
      "uri": "https://boxd.it/4DLW",
      "rating": 4.0,
-     "pos": 582
+     "pos": 583
     },
     {
      "name": "To Live and Die in L.A.",
      "year": "1985",
      "uri": "https://boxd.it/1XFo",
      "rating": 4.0,
-     "pos": 583
+     "pos": 584
     },
     {
      "name": "The Eternal Memory",
      "year": "2023",
      "uri": "https://boxd.it/D4g0",
      "rating": 4.0,
-     "pos": 584
+     "pos": 585
     },
     {
      "name": "Take Shelter",
      "year": "2011",
      "uri": "https://boxd.it/DQ",
      "rating": 4.0,
-     "pos": 585
+     "pos": 586
     },
     {
      "name": "For a Few Dollars More",
      "year": "1965",
      "uri": "https://boxd.it/29eu",
      "rating": 4.0,
-     "pos": 586
+     "pos": 587
     },
     {
      "name": "Navalny",
      "year": "2022",
      "uri": "https://boxd.it/yV2g",
      "rating": 4.0,
-     "pos": 587
+     "pos": 588
     },
     {
      "name": "20 Days in Mariupol",
      "year": "2023",
      "uri": "https://boxd.it/E32S",
      "rating": 4.0,
-     "pos": 588
+     "pos": 589
     }
    ]
   }
@@ -2636,6 +2473,10 @@
   {
    "at": "2026-12-30T03:52:36Z",
    "text": "La Bola Negra had only one possible spot and was placed there."
+  },
+  {
+   "at": "2026-12-30T03:55:49Z",
+   "text": "Dune: Part Three (2026) placed at #262, below Thief."
   }
  ]
 }
