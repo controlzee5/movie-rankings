@@ -28,13 +28,13 @@ oc = run('order_check.py');   add('List order vs ranking (do not assume which fi
 tl = run('top250_live.py');   add("Public 'Chris's Top 250' list differs", tl, 'LIVE TOP 250 MATCHES' not in tl)
 di = run('diary.py')
 if 'nothing new' not in di:
-    add('New diary entries', di, True)
+    add('New diary entries', di, False, info=True)
     for m in re.finditer(r'^TOP 250: (.+?) \((\d{4})\) (?:new|[\d.]+ -> )([\d.]+)★', di, re.M):
         name, year, rt = m.groups()
         if float(rt) >= 4:
             args = ['place.py', name, year, rt] + ([] if ' new' in m.group(0) else ['--rerate'])
             out = run(*args).splitlines()
-            add(f'Where {name} ({year}) can go', '\n'.join(out[:3] + [l for l in out if l.startswith('  #')][:40]), True)
+            add(f'Where {name} ({year}) can go', '\n'.join(out[:3] + [l for l in out if l.startswith('  #')][:40]), False, info=True)
 
 lc = run('listcheck.py')
 if 'no lists to add films to' not in lc:
@@ -43,7 +43,7 @@ pe = run('pending.py')
 n = int(re.search(r'(\d+) question', pe).group(1)) if re.search(r'(\d+) question', pe) else 0
 if n: add('Questions for you', f'{n} question(s) waiting. Answer them at https://controlzee5.github.io/movie-rankings/', True)
 other = [l for l in pe.splitlines() if 'question(s) waiting' not in l]
-if other: add('Automatic changes', '\n'.join(other), True)
+if other: add('Automatic changes', '\n'.join(other), any('Something kept repeating' in l or 'needs fixing' in l for l in other), info=True)
 report = '# Daily movie check\n\n' + ('\n\n'.join(sections) if sections else 'All clean.')
 open('report.md', 'w').write(report + '\n')
 print(report)
