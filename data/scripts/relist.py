@@ -25,7 +25,7 @@ for f,(t,items) in sorted(load_lists().items()):
         out.append(f"{t}: #{cur} → probably REMOVE (every film on it is {CAPPED[t]:g}★+, this is now {r:g}★)"); continue
     lo=max([i+1 for i,(p,x,n) in enumerate(rest) if x and above(x) is True]+[0])      # earliest new index
     hi=min([i for i,(p,x,n) in enumerate(rest) if x and above(x) is False]+[len(rest)]) # latest new index
-    if lo>hi: out.append(f"{t}: #{cur} → CONFLICT, list needs a wider fix"); continue
+    if lo>hi: out.append(f"{t}: #{cur} → no clean spot yet (this list's order disagrees with your ranking elsewhere; settle the open question for this list first)"); continue
     if lo<=cur-1<=hi: continue   # current spot still fine
     after=rest[lo-1][2] if lo>0 else None; before=rest[hi][2] if hi<len(rest) else None
     spot=f"#{lo+1}" if lo==hi else f"#{lo+1}–{hi+1}"

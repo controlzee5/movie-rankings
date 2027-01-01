@@ -1,6 +1,37 @@
 {
- "at": "2027-01-01T15:30:35Z",
- "tasks": [],
+ "at": "2027-01-01T15:53:45Z",
+ "tasks": [
+  {
+   "id": "which:My Top 25 Sequels:https://boxd.it/2bcg>https://boxd.it/29QI",
+   "type": "which",
+   "list": "My Top 25 Sequels",
+   "pairs": [
+    [
+     "Before Sunset",
+     "Harry Potter and the Chamber of Secrets"
+    ]
+   ],
+   "hub": "https://boxd.it/2bcg",
+   "films": [
+    {
+     "name": "Before Sunset",
+     "year": "2004",
+     "uri": "https://boxd.it/2bcg",
+     "rating": 4.5,
+     "pos": 208,
+     "dir": "up"
+    },
+    {
+     "name": "Harry Potter and the Chamber of Secrets",
+     "year": "2002",
+     "uri": "https://boxd.it/29QI",
+     "rating": 4.5,
+     "pos": 139,
+     "dir": "down"
+    }
+   ]
+  }
+ ],
  "messages": [
   {
    "at": "2026-12-29T12:38:32Z",
@@ -81,6 +112,10 @@
   {
    "at": "2027-01-01T15:30:35Z",
    "text": "John Wick: Chapter 2 had only one possible spot and was placed there."
+  },
+  {
+   "at": "2027-01-01T15:53:59Z",
+   "text": "Correction to the earlier top 250 edits: the full list is REMOVE E.T. (1982); ADD Blade Runner 2049 (2017) at #162; MOVE John Wick: Chapter 2 to #211; MOVE Now You See Me to #212; MOVE Dawn of the Planet of the Apes to #213."
   }
  ],
  "adds": []

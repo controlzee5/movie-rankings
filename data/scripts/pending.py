@@ -5,6 +5,18 @@ sys.path.insert(0, '.')
 from load import D, ratings, byname, excl, load_lists, key
 import placelib
 
+def stale_spots(k):
+    # After a re-rate: if you already moved the film on its lists so they fit the new stars, use those spots;
+    # if any list still has it among films of its old star tier, ignore its list spots.
+    r = ratings[k]['r']
+    for f, (t, it) in load_lists().items():
+        s = [key(i) for i in sorted(it, key=lambda i: i['pos'])]
+        if k not in s: continue
+        p = s.index(k)
+        if any(o in ratings and ratings[o]['r'] < r for o in s[:p] if o) or any(o in ratings and ratings[o]['r'] > r for o in s[p + 1:] if o):
+            return True
+    return False
+
 def build():
     notes = []
     rows = placelib.read_top()
@@ -33,10 +45,11 @@ def build():
     awaiting |= rerated
     bad = {(t, b): [a for a in aa if a not in awaiting] for (t, b), aa in bad.items() if b not in awaiting}
     bad = {k: v for k, v in bad.items() if v}
-    if not queue:
+    if True:
         bylist = collections.defaultdict(list)
         for (t, b), aa in bad.items():
-            for a in aa: bylist[t].append((a, b))
+            for a in aa:
+                if a not in queued and b not in queued: bylist[t].append((a, b))   # a mover you named is placed first
         for t, pairs in bylist.items():
             ups = [a for a, b in pairs]; downs = [b for a, b in pairs]
             films = []
@@ -54,9 +67,9 @@ def build():
     for r in rows:
         k = r['LetterboxdURI']
         if k in ratings and float(r['Rating']) != ratings[k]['r'] and k not in queued:
-            todo.append((k, True, f"re-rated {float(r['Rating']):g} → {ratings[k]['r']:g}★"))
+            todo.append((k, stale_spots(k), f"re-rated {float(r['Rating']):g} → {ratings[k]['r']:g}★"))
     for k, rerate, why in todo:
-        w = placelib.window(k, ratings[k]['r'], rerate)
+        w = placelib.window(k, ratings[k]['r'], rerate, ignore=awaiting - {k})
         t = dict(id=f'place:{k}:{ratings[k]["r"]}', type='place', why=why, rerate=rerate, film=lbl(k), **w)
         if w['conflict']: notes.append(f"{ratings[k]['name']}: your lists put it both above and below {', '.join(w['conflict'])}. A list needs fixing first.")
         elif not w['candidates']:

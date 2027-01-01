@@ -65,14 +65,14 @@ for f in sorted(glob.glob(D + 'answers/*.json')):
                 msgs.append(f"List edits for {v['name']}: " + out.replace('\n', '; ')); report.append(f"### {v['name']}: list edits\n```\n{out}\n```")
 json.dump(queue, open(QF, 'w'), indent=1)
 
+tasks, notes = pending.build()
+notes = list(dict.fromkeys(notes))
 after = top250()
 if after != before:
     ed = edits(before, after)
     msgs.append("Edit your Letterboxd list 'Chris's Top 250': " + '; '.join(ed))
     report.append("### Edits for your Letterboxd list 'Chris's Top 250'\n```\n" + '\n'.join(ed) + "\n```")
 
-tasks, notes = pending.build()
-notes = list(dict.fromkeys(notes))
 now = datetime.datetime.now(datetime.UTC).isoformat(timespec='seconds').replace('+00:00', 'Z')
 old = P.get('messages', [])
 old += [dict(at=now, text=m) for m in msgs + notes]
