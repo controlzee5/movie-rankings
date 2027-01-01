@@ -21,5 +21,5 @@ if __name__=='__main__':
     if lv is None: print('COULD NOT LOAD the full live list (blocked or partial); try again later'); sys.exit(2)
     w=want()
     if lv==w: print(f'LIVE TOP 250 MATCHES ({len(lv)} films)'); sys.exit(0)
-    print(f'LIVE DIFFERS: do these on your Letterboxd list, in order, top to bottom:')
+    print(f'LIVE DIFFERS: do these on your Letterboxd list, in this order (numbers are right at each step):')
     for e in ordered_edits(lv,w): print('  '+e)

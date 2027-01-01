@@ -17,20 +17,30 @@ def ordered_edits(old, new):
         else: tails[j] = i
     keep = set(); i = tails[-1] if tails else -1
     while i >= 0: keep.add(common_new[i]); i = prev[i]
-    for n, x in enumerate(new):
+    # Removes bottom-up, then adds/moves from the bottom of the new list up, each put right above the
+    # film that follows it in the new list. Numbers are worked out on the list as it is at that step.
+    cur = list(old); out = []
+    for x in sorted([x for x in old if x not in new], key=cur.index, reverse=True):
+        out.append(f'REMOVE {lab(x)} (#{cur.index(x) + 1})'); cur.remove(x)
+    for n in range(len(new) - 1, -1, -1):
+        x = new[n]
         if x in keep: continue
-        verb = 'ADD' if x not in old else 'MOVE'
-        out.append(f'{verb} {lab(x)} ' + (f'right below {lab(new[n-1])}' if n else 'to the very top'))
+        was = cur.index(x) + 1 if x in cur else None
+        if x in cur: cur.remove(x)
+        i = cur.index(new[n + 1]) if n + 1 < len(new) else len(cur)
+        cur.insert(i, x)
+        out.append(f'MOVE {lab(x)} #{was} -> #{i + 1}' if was else f'ADD {lab(x)} at #{i + 1}')
+    assert cur == new
     return out
 
 def check(old, new, steps):
-    """Follow the steps on old and confirm the result is new."""
+    """Follow the numbered steps on old and confirm the result is new."""
+    import re
     cur = list(old); by = {lab(x): x for x in old + new}
     for s in steps:
-        verb, rest = s.split(' ', 1)
-        if verb == 'REMOVE': cur.remove(by[rest]); continue
-        film, _, ref = rest.partition(' right below ')
-        x = by[film.replace(' to the very top', '')]
-        if x in cur: cur.remove(x)
-        cur.insert(cur.index(by[ref]) + 1 if ref else 0, x)
+        m = re.match(r'(REMOVE|MOVE|ADD) (.+?) (?:\(#(\d+)\)|#(\d+) -> #(\d+)|at #(\d+))$', s)
+        verb, f = m.group(1), by[m.group(2)]
+        if verb == 'REMOVE': assert cur[int(m.group(3)) - 1] == f; cur.remove(f)
+        elif verb == 'MOVE': assert cur[int(m.group(4)) - 1] == f; cur.remove(f); cur.insert(int(m.group(5)) - 1, f)
+        else: cur.insert(int(m.group(6)) - 1, f)
     return cur == new

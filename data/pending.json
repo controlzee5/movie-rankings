@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T16:21:43Z",
+ "at": "2027-01-01T16:25:22Z",
  "tasks": [],
  "messages": [
   {
@@ -36,11 +36,7 @@
   },
   {
    "at": "2027-01-01T16:21:22Z",
-   "text": "List edit: Best of the 2000s: MOVE Harry Potter and the Chamber of Secrets right below Before Sunset (#33 → #40)."
-  },
-  {
-   "at": "2027-01-01T16:21:22Z",
-   "text": "Edit your Letterboxd list 'Chris's Top 250', in this order: REMOVE E.T. the Extra-Terrestrial (1982); ADD Blade Runner 2049 right below Dunkirk; MOVE Chamber of Secrets right below Blade Runner 2049; MOVE John Wick: Chapter 2 right below Chamber of Secrets; MOVE Now You See Me right below John Wick: Chapter 2; MOVE Dawn of the Planet of the Apes right below Now You See Me"
+   "text": "Edit your Letterboxd list 'Chris's Top 250', in this order: REMOVE E.T. the Extra-Terrestrial (#250); MOVE Dawn of the Planet of the Apes #210 -> #212; MOVE Now You See Me #202 -> #211; MOVE John Wick: Chapter 2 #186 -> #210; MOVE Harry Potter and the Chamber of Secrets #139 -> #209; ADD Blade Runner 2049 at #209"
   }
  ],
  "adds": []

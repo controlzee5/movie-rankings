@@ -59,7 +59,7 @@ if live is not None: before = live
 if after != before:
     ed = edits(before, after)
     msgs.append("Edit your Letterboxd list 'Chris's Top 250': " + '; '.join(ed))
-    bylist["Chris's Top 250 (do these in order, top to bottom)"] = ed
+    bylist["Chris's Top 250 (do these in this order)"] = ed
 
 for L, lines in bylist.items():
     report.append(f'### {L}\n' + '\n'.join(f'- {l}' for l in lines))
