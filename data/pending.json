@@ -1,158 +1,6 @@
 {
- "at": "2027-01-01T12:42:18Z",
+ "at": "2027-01-01T15:29:57Z",
  "tasks": [
-  {
-   "id": "which:Best of the 2010s:https://boxd.it/3178>https://boxd.it/ayGu,https://boxd.it/araG>https://boxd.it/ayGu,https://boxd.it/bSVc>https://boxd.it/2Bsu,https://boxd.it/bSVc>https://boxd.it/3XyQ,https://boxd.it/bSVc>https://boxd.it/ayGu,https://boxd.it/d0Y6>https://boxd.it/2Bsu,https://boxd.it/d0Y6>https://boxd.it/3XyQ,https://boxd.it/d0Y6>https://boxd.it/ayGu,https://boxd.it/gH0O>https://boxd.it/ayGu",
-   "type": "which",
-   "list": "Best of the 2010s",
-   "pairs": [
-    [
-     "Steve Jobs",
-     "John Wick: Chapter 2"
-    ],
-    [
-     "Once Upon a Time... in Hollywood",
-     "John Wick: Chapter 2"
-    ],
-    [
-     "Boyhood",
-     "John Wick: Chapter 2"
-    ],
-    [
-     "Mission: Impossible – Fallout",
-     "John Wick: Chapter 2"
-    ],
-    [
-     "Dunkirk",
-     "John Wick: Chapter 2"
-    ],
-    [
-     "Mission: Impossible – Fallout",
-     "Now You See Me"
-    ],
-    [
-     "Dunkirk",
-     "Now You See Me"
-    ],
-    [
-     "Mission: Impossible – Fallout",
-     "Dawn of the Planet of the Apes"
-    ],
-    [
-     "Dunkirk",
-     "Dawn of the Planet of the Apes"
-    ]
-   ],
-   "hub": null,
-   "films": [
-    {
-     "name": "Steve Jobs",
-     "year": "2015",
-     "uri": "https://boxd.it/araG",
-     "rating": 4.5,
-     "pos": 187,
-     "dir": "up"
-    },
-    {
-     "name": "Once Upon a Time... in Hollywood",
-     "year": "2019",
-     "uri": "https://boxd.it/gH0O",
-     "rating": 4.5,
-     "pos": 192,
-     "dir": "up"
-    },
-    {
-     "name": "Boyhood",
-     "year": "2014",
-     "uri": "https://boxd.it/3178",
-     "rating": 4.5,
-     "pos": 198,
-     "dir": "up"
-    },
-    {
-     "name": "Mission: Impossible – Fallout",
-     "year": "2018",
-     "uri": "https://boxd.it/bSVc",
-     "rating": 4.5,
-     "pos": 211,
-     "dir": "up"
-    },
-    {
-     "name": "Dunkirk",
-     "year": "2017",
-     "uri": "https://boxd.it/d0Y6",
-     "rating": 4.5,
-     "pos": 212,
-     "dir": "up"
-    },
-    {
-     "name": "John Wick: Chapter 2",
-     "year": "2017",
-     "uri": "https://boxd.it/ayGu",
-     "rating": 4.5,
-     "pos": 186,
-     "dir": "down"
-    },
-    {
-     "name": "Now You See Me",
-     "year": "2013",
-     "uri": "https://boxd.it/2Bsu",
-     "rating": 4.5,
-     "pos": 202,
-     "dir": "down"
-    },
-    {
-     "name": "Dawn of the Planet of the Apes",
-     "year": "2014",
-     "uri": "https://boxd.it/3XyQ",
-     "rating": 4.5,
-     "pos": 210,
-     "dir": "down"
-    }
-   ]
-  },
-  {
-   "id": "which:My Top 25 Sequels:https://boxd.it/2bcg>https://boxd.it/29QI,https://boxd.it/2bcg>https://boxd.it/ayGu",
-   "type": "which",
-   "list": "My Top 25 Sequels",
-   "pairs": [
-    [
-     "Before Sunset",
-     "Harry Potter and the Chamber of Secrets"
-    ],
-    [
-     "Before Sunset",
-     "John Wick: Chapter 2"
-    ]
-   ],
-   "hub": "https://boxd.it/2bcg",
-   "films": [
-    {
-     "name": "Before Sunset",
-     "year": "2004",
-     "uri": "https://boxd.it/2bcg",
-     "rating": 4.5,
-     "pos": 209,
-     "dir": "up"
-    },
-    {
-     "name": "Harry Potter and the Chamber of Secrets",
-     "year": "2002",
-     "uri": "https://boxd.it/29QI",
-     "rating": 4.5,
-     "pos": 139,
-     "dir": "down"
-    },
-    {
-     "name": "John Wick: Chapter 2",
-     "year": "2017",
-     "uri": "https://boxd.it/ayGu",
-     "rating": 4.5,
-     "pos": 186,
-     "dir": "down"
-    }
-   ]
-  },
   {
    "id": "place:https://boxd.it/b8wK:4.5",
    "type": "place",
@@ -1454,6 +1302,26 @@
   {
    "at": "2026-12-31T12:35:42Z",
    "text": "The Debut had only one possible spot and was placed there."
+  },
+  {
+   "at": "2027-01-01T15:29:57Z",
+   "text": "Best of the 2010s: noted that Dunkirk, John Wick: Chapter 2, Now You See Me, Dawn of the Planet of the Apes moved."
+  },
+  {
+   "at": "2027-01-01T15:29:57Z",
+   "text": "Dunkirk: your lists put it both above and below 28 Years Later (2025), A Bronx Tale (1993), A.I. Artificial Intelligence (2001), After Hours (1985), Almost Famous (2000), Anatomy of a Fall (2023), Babylon (2022), Batman Begins (2005), Before Sunset (2004), Behemoth! (2026). A list needs fixing first."
+  },
+  {
+   "at": "2027-01-01T15:29:57Z",
+   "text": "John Wick: Chapter 2: your lists put it both above and below 28 Years Later (2025), A Bronx Tale (1993), A.I. Artificial Intelligence (2001), After Hours (1985), Almost Famous (2000), Anatomy of a Fall (2023), Babylon (2022), Batman Begins (2005), Before Sunset (2004), Behemoth! (2026). A list needs fixing first."
+  },
+  {
+   "at": "2027-01-01T15:29:57Z",
+   "text": "Now You See Me: your lists put it both above and below 28 Years Later (2025), A Bronx Tale (1993), A.I. Artificial Intelligence (2001), After Hours (1985), Almost Famous (2000), Anatomy of a Fall (2023), Babylon (2022), Batman Begins (2005), Before Sunset (2004), Behemoth! (2026). A list needs fixing first."
+  },
+  {
+   "at": "2027-01-01T15:29:57Z",
+   "text": "Dawn of the Planet of the Apes: your lists put it both above and below 28 Years Later (2025), A Bronx Tale (1993), A.I. Artificial Intelligence (2001), After Hours (1985), Almost Famous (2000), Anatomy of a Fall (2023), Babylon (2022), Batman Begins (2005), Before Sunset (2004), Behemoth! (2026). A list needs fixing first."
   }
  ],
  "adds": []
