@@ -91,7 +91,7 @@ def build():
         w = placelib.window(k, ratings[k]['r'], bool(rerate), ignore=awaiting - {k}, stale_lists=sl)
         if sl: why += ' (still in its old spot on ' + ', '.join(sorted(sl)) + '; you\'ll get the exact edit after placing)'
         t = dict(id=f'place:{k}:{ratings[k]["r"]}', type='place', why=why, rerate=bool(sl), stale_lists=sorted(sl or []), film=lbl(k), **w)
-        if w['conflict']: notes.append(f"{ratings[k]['name']}: your lists put it both above and below {', '.join(w['conflict'])}. A list needs fixing first.")
+        if w['conflict']: notes.append(f"{ratings[k]['name']}: its lists disagree about where it goes, so it is on hold for now. Claude will look at it.")
         elif not w['candidates']:
             placelib.place(k, ratings[k]['name'], ratings[k]['year'], ratings[k]['r'], w['after'] and w['after']['uri'])
             if k in queued: json.dump([q for q in queue if q['uri'] != k], open(QF, 'w'), indent=1)
