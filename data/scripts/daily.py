@@ -45,6 +45,7 @@ if n: add('Questions for you', f'{n} question(s) waiting. Answer them at https:/
 other = [l for l in pe.splitlines() if 'question(s) waiting' not in l]
 if other: add('Automatic changes', '\n'.join(other), any('Something kept repeating' in l or 'needs fixing' in l for l in other), info=True)
 report = '# Daily movie check\n\n' + ('\n\n'.join(sections) if sections else 'All clean.')
+if len(report) > 60000: report = report[:60000] + '\n```\n\n(cut short: too long for an issue)'
 open('report.md', 'w').write(report + '\n')
 print(report)
 print('NOTIFY=1' if notify else 'NOTIFY=0')

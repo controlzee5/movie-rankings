@@ -28,7 +28,11 @@ def build():
     AF = D + 'awaiting.json'; awaiting = set(json.load(open(AF))) if os.path.exists(AF) else set()
     flagged = {b for (t, b) in bad} | {a for aa in bad.values() for a in aa}
     awaiting &= flagged; json.dump(sorted(awaiting), open(AF, 'w'))
-    bad = {(t, b): aa for (t, b), aa in bad.items() if b not in awaiting and not set(aa) & awaiting}
+    # a re-rated film waiting to be re-placed isn't a "which film moved" question
+    rerated = {r['LetterboxdURI'] for r in rows if r['LetterboxdURI'] in ratings and float(r['Rating']) != ratings[r['LetterboxdURI']]['r']}
+    awaiting |= rerated
+    bad = {(t, b): [a for a in aa if a not in awaiting] for (t, b), aa in bad.items() if b not in awaiting}
+    bad = {k: v for k, v in bad.items() if v}
     if not queue:
         bylist = collections.defaultdict(list)
         for (t, b), aa in bad.items():
