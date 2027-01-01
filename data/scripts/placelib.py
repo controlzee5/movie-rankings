@@ -15,14 +15,15 @@ def write_top(rows):
     w = csv.writer(open(D+'four-star-order.csv', 'w', newline='', encoding='utf-8')); w.writerow(['Overall','4★ rank','Name','Year','Letterboxd URI','Locked'])
     for k, r in enumerate([r for r in rows if float(r['Rating']) == 4.0], 1): w.writerow([r['Position'], k, r['Name'], r['Year'], r['LetterboxdURI'], 'yes'])
 
-def window(k, r, rerate=False, ignore=()):
+def window(k, r, rerate=False, ignore=(), stale_lists=None):
     """Films (in order) the film k (rated r) must be compared against, and the film just above that window."""
     ratings[k]['r'] = r
     top = [x['LetterboxdURI'] for x in read_top()]
     top = [x for x in top if x != k]
     G = collections.defaultdict(set)
     for f, (t, items) in load_lists().items():
-        s = [key(i) for i in sorted(items, key=lambda i: i['pos']) if key(i) and not (rerate and key(i) == k) and (key(i) == k or key(i) not in ignore)]
+        drop_k = rerate if stale_lists is None else t.strip() in stale_lists   # this list still has k's old spot
+        s = [key(i) for i in sorted(items, key=lambda i: i['pos']) if key(i) and not (drop_k and key(i) == k) and (key(i) == k or key(i) not in ignore)]
         for a, b in itertools.combinations(s, 2):
             if a in ratings and b in ratings and ratings[a]['r'] == ratings[b]['r']: G[a].add(b)
     tier = [x for x in top if ratings.get(x, {}).get('r') == r]

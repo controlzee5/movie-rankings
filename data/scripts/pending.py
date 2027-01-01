@@ -5,17 +5,35 @@ sys.path.insert(0, '.')
 from load import D, ratings, byname, excl, load_lists, key
 import placelib
 
-def stale_spots(k):
-    # After a re-rate: if you already moved the film on its lists so they fit the new stars, use those spots;
-    # if any list still has it among films of its old star tier, ignore its list spots.
-    r = ratings[k]['r']
-    for f, (t, it) in load_lists().items():
+SNAPF = D + 'list-snapshot.json'   # per film, per list: the films above it, saved while its rating was settled
+
+def sides(k, L=None):
+    out = {}
+    for f, (t, it) in (L or load_lists()).items():
         s = [key(i) for i in sorted(it, key=lambda i: i['pos'])]
-        if k not in s: continue
-        p = s.index(k)
-        if any(o in ratings and ratings[o]['r'] < r for o in s[:p] if o) or any(o in ratings and ratings[o]['r'] > r for o in s[p + 1:] if o):
-            return True
-    return False
+        if k in s: p = s.index(k); out[t.strip()] = [[o for o in s[:p] if o], [o for o in s[p + 1:] if o]]
+    return out
+
+def stale_lists(k):
+    """Lists where a re-rated film still sits in its old spot (you haven't moved it there yet), judged list by list:
+    a list counts as updated if a film that was above it is now below it, or the other way round."""
+    snap = json.load(open(SNAPF)) if os.path.exists(SNAPF) else {}
+    old = snap.get(k, {}); r = ratings[k]['r']; stale = set()
+    for t, (up, down) in sides(k).items():
+        if t in old:
+            oup, odown = set(old[t][0]), set(old[t][1])
+            if not (oup & set(down) or odown & set(up)): stale.add(t)
+        elif any(o in ratings and ratings[o]['r'] < r for o in up) or any(o in ratings and ratings[o]['r'] > r for o in down):
+            stale.add(t)   # no snapshot (film newly added to this list): stale only if its spot doesn't fit the new stars
+    return stale
+
+def save_snapshot(skip):
+    L = load_lists(); snap = json.load(open(SNAPF)) if os.path.exists(SNAPF) else {}
+    for r in placelib.read_top():
+        k = r['LetterboxdURI']
+        if k in skip or k not in ratings or float(r['Rating']) != ratings[k]['r']: continue   # keep the pre-re-rate snapshot
+        snap[k] = sides(k, L)
+    json.dump(snap, open(SNAPF, 'w'))
 
 def build():
     notes = []
@@ -67,10 +85,12 @@ def build():
     for r in rows:
         k = r['LetterboxdURI']
         if k in ratings and float(r['Rating']) != ratings[k]['r'] and k not in queued:
-            todo.append((k, stale_spots(k), f"re-rated {float(r['Rating']):g} → {ratings[k]['r']:g}★"))
+            todo.append((k, stale_lists(k), f"re-rated {float(r['Rating']):g} → {ratings[k]['r']:g}★"))
     for k, rerate, why in todo:
-        w = placelib.window(k, ratings[k]['r'], rerate, ignore=awaiting - {k})
-        t = dict(id=f'place:{k}:{ratings[k]["r"]}', type='place', why=why, rerate=rerate, film=lbl(k), **w)
+        sl = rerate if isinstance(rerate, set) else None
+        w = placelib.window(k, ratings[k]['r'], bool(rerate), ignore=awaiting - {k}, stale_lists=sl)
+        if sl: why += ' (still in its old spot on ' + ', '.join(sorted(sl)) + '; you\'ll get the exact edit after placing)'
+        t = dict(id=f'place:{k}:{ratings[k]["r"]}', type='place', why=why, rerate=bool(sl), stale_lists=sorted(sl or []), film=lbl(k), **w)
         if w['conflict']: notes.append(f"{ratings[k]['name']}: your lists put it both above and below {', '.join(w['conflict'])}. A list needs fixing first.")
         elif not w['candidates']:
             placelib.place(k, ratings[k]['name'], ratings[k]['year'], ratings[k]['r'], w['after'] and w['after']['uri'])
@@ -88,6 +108,7 @@ def build_again(notes):
 
 if __name__ == '__main__':
     tasks, notes = build()
+    save_snapshot(set())
     old = json.load(open(D + 'pending.json')) if os.path.exists(D + 'pending.json') else {}
     msgs = old.get('messages', [])
     notes = list(dict.fromkeys(notes))
